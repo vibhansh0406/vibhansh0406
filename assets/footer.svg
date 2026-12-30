@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" fill="none">
+  <defs>
+    <clipPath id="ftClip">
+      <rect x="1" y="1" width="1198" height="124" rx="18"/>
+    </clipPath>
+    <linearGradient id="ftBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06070C"/>
+      <stop offset="100%" stop-color="#0B0F1E"/>
+    </linearGradient>
+    <linearGradient id="rib1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="rib2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="starTail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .wave-a {
+      animation: slideWaveA 12s linear infinite;
+    }
+    .wave-b {
+      animation: slideWaveB 16s linear infinite;
+    }
+    @keyframes slideWaveA {
+      0%   { transform: translateX(0px); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes slideWaveB {
+      0%   { transform: translateX(-600px); }
+      100% { transform: translateX(0px); }
+    }
+    .comet {
+      animation: shoot 7s ease-in infinite;
+    }
+    @keyframes shoot {
+      0%   { transform: translate(-180px, 0px); opacity: 0; }
+      10%  { opacity: 1; }
+      35%  { transform: translate(1280px, 16px); opacity: 0; }
+      100% { transform: translate(1280px, 16px); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#ftClip)">
+    <rect width="1200" height="126" fill="url(#ftBg)"/>
+
+    <!-- Multi-Layer Seamless Scrolling Waves -->
+    <g class="wave-a">
+      <path d="M 0 92 Q 150 68 300 92 T 600 92 T 900 92 T 1200 92 T 1500 92 T 1800 92 L 1800 132 L 0 132 Z"
+            fill="url(#rib1)" fill-opacity="0.24"/>
+      <path d="M 0 92 Q 150 68 300 92 T 600 92 T 900 92 T 1200 92 T 1500 92 T 1800 92"
+            fill="none" stroke="url(#rib1)" stroke-width="1.6"/>
+    </g>
+
+    <g class="wave-b">
+      <path d="M 0 102 Q 150 120 300 102 T 600 102 T 900 102 T 1200 102 T 1500 102 T 1800 102 L 1800 132 L 0 132 Z"
+            fill="url(#rib2)" fill-opacity="0.32"/>
+      <path d="M 0 102 Q 150 120 300 102 T 600 102 T 900 102 T 1200 102 T 1500 102 T 1800 102"
+            fill="none" stroke="url(#rib2)" stroke-width="1.4"/>
+    </g>
+
+    <!-- Shooting Star Across Horizon -->
+    <g class="comet">
+      <line x1="0" y1="20" x2="115" y2="20" stroke="url(#starTail)" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="115" cy="20" r="2.6" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Sign-Off Typography -->
+    <text x="600" y="44" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="4.2" fill="#F4F6FB">BUILD  ·  SHIP  ·  REPEAT</text>
+    <text x="600" y="66" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.5" letter-spacing="1.8" fill="#8A96B2">CRAFTED BY VIBHANSH  //  VEDA LAB  ·  2026</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="124" rx="18" fill="none" stroke="#1C243B" stroke-width="1.2"/>
+</svg>

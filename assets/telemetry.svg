@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <clipPath id="telClip">
+      <rect x="1" y="1" width="1198" height="298" rx="18"/>
+    </clipPath>
+    <linearGradient id="telBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090C16"/>
+      <stop offset="100%" stop-color="#06070C"/>
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+    <linearGradient id="waveArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#A78BFA" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cometGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .ring-pulse {
+      animation: rPulse 3.6s ease-in-out infinite;
+    }
+    @keyframes rPulse {
+      0%, 100% { stroke-opacity: 0.95; }
+      50%      { stroke-opacity: 0.55; }
+    }
+    .wave-draw {
+      stroke-dasharray: 1600;
+      stroke-dashoffset: 0;
+      animation: wShimmer 8s ease-in-out infinite;
+    }
+    @keyframes wShimmer {
+      0%   { stroke-opacity: 0.85; }
+      50%  { stroke-opacity: 1; }
+      100% { stroke-opacity: 0.85; }
+    }
+    .beacon {
+      animation: beaconPing 2.4s ease-out infinite;
+      transform-origin: 1088.21px 200.00px;
+    }
+    @keyframes beaconPing {
+      0%   { transform: scale(1); opacity: 0.9; }
+      100% { transform: scale(3.2); opacity: 0; }
+    }
+    .live-dot {
+      animation: blink 2s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.3; }
+    }
+  </style>
+
+  <g clip-path="url(#telClip)">
+    <rect width="1200" height="300" fill="url(#telBg)"/>
+
+    <!-- Header Row -->
+    <g font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5">
+      <circle cx="42" cy="31" r="4" fill="#22D3EE" class="live-dot"/>
+      <text x="55" y="35" fill="#F4F6FB" font-weight="700" letter-spacing="1.6">MISSION TELEMETRY</text>
+      <text x="234" y="35" fill="#4D5875">//  2026 REAL-TIME GITHUB METRICS</text>
+      <text x="1164" y="35" text-anchor="end" fill="#8A96B2">SYNCED 31 DEC 2026</text>
+    </g>
+
+    <!-- 4 KPI Cards -->
+    
+    <g>
+      <rect x="36" y="58" width="273" height="102" rx="14" fill="#0B0E18" stroke="#1C243B" stroke-width="1"/>
+      <rect x="37" y="59" width="271" height="2" rx="1" fill="#A78BFA" fill-opacity="0.65"/>
+      <circle cx="261" cy="108" r="25" fill="none" stroke="#A78BFA" stroke-opacity="0.14" stroke-width="5"/>
+      <circle cx="261" cy="108" r="25" fill="none" stroke="#A78BFA" stroke-width="5" stroke-linecap="round"
+              stroke-dasharray="157.08" stroke-dashoffset="30.10"
+              transform="rotate(-90 261 108)" class="ring-pulse" style="animation-delay:0s"/>
+      <text x="261" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11" font-weight="700" fill="#F4F6FB">80%</text>
+      <text x="56" y="86" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.2" letter-spacing="1.2" fill="#8A96B2">TOTAL CONTRIBUTIONS</text>
+      <text x="56" y="124" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="800" fill="#F4F6FB">2,021</text>
+      <text x="56" y="146" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.5" fill="#A78BFA">Peak: 530 on Dec 15</text>
+    </g>
+    <g>
+      <rect x="321" y="58" width="273" height="102" rx="14" fill="#0B0E18" stroke="#1C243B" stroke-width="1"/>
+      <rect x="322" y="59" width="271" height="2" rx="1" fill="#22D3EE" fill-opacity="0.65"/>
+      <circle cx="546" cy="108" r="25" fill="none" stroke="#22D3EE" stroke-opacity="0.14" stroke-width="5"/>
+      <circle cx="546" cy="108" r="25" fill="none" stroke="#22D3EE" stroke-width="5" stroke-linecap="round"
+              stroke-dasharray="157.08" stroke-dashoffset="20.13"
+              transform="rotate(-90 546 108)" class="ring-pulse" style="animation-delay:-0.8s"/>
+      <text x="546" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11" font-weight="700" fill="#F4F6FB">87%</text>
+      <text x="341" y="86" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.2" letter-spacing="1.2" fill="#8A96B2">COMMITS SHIPPED</text>
+      <text x="341" y="124" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="800" fill="#F4F6FB">1,762</text>
+      <text x="341" y="146" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.5" fill="#22D3EE">87% of total activity</text>
+    </g>
+    <g>
+      <rect x="606" y="58" width="273" height="102" rx="14" fill="#0B0E18" stroke="#1C243B" stroke-width="1"/>
+      <rect x="607" y="59" width="271" height="2" rx="1" fill="#FB7185" fill-opacity="0.65"/>
+      <circle cx="831" cy="108" r="25" fill="none" stroke="#FB7185" stroke-opacity="0.14" stroke-width="5"/>
+      <circle cx="831" cy="108" r="25" fill="none" stroke="#FB7185" stroke-width="5" stroke-linecap="round"
+              stroke-dasharray="157.08" stroke-dashoffset="142.94"
+              transform="rotate(-90 831 108)" class="ring-pulse" style="animation-delay:-1.6s"/>
+      <text x="831" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11" font-weight="700" fill="#F4F6FB">9%</text>
+      <text x="626" y="86" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.2" letter-spacing="1.2" fill="#8A96B2">PULL REQUESTS</text>
+      <text x="626" y="124" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="800" fill="#F4F6FB">174</text>
+      <text x="626" y="146" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.5" fill="#FB7185">9 issues opened</text>
+    </g>
+    <g>
+      <rect x="891" y="58" width="273" height="102" rx="14" fill="#0B0E18" stroke="#1C243B" stroke-width="1"/>
+      <rect x="892" y="59" width="271" height="2" rx="1" fill="#34D399" fill-opacity="0.65"/>
+      <circle cx="1116" cy="108" r="25" fill="none" stroke="#34D399" stroke-opacity="0.14" stroke-width="5"/>
+      <circle cx="1116" cy="108" r="25" fill="none" stroke="#34D399" stroke-width="5" stroke-linecap="round"
+              stroke-dasharray="157.08" stroke-dashoffset="135.09"
+              transform="rotate(-90 1116 108)" class="ring-pulse" style="animation-delay:-2.4s"/>
+      <text x="1116" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11" font-weight="700" fill="#F4F6FB">51d</text>
+      <text x="911" y="86" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.2" letter-spacing="1.2" fill="#8A96B2">LONGEST STREAK</text>
+      <text x="911" y="124" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="800" fill="#F4F6FB">12d</text>
+      <text x="911" y="146" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.5" fill="#34D399">51 active days · 4d now</text>
+    </g>
+
+    <!-- Velocity Chart Header -->
+    <text x="56" y="178" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.2" letter-spacing="1.4" fill="#8A96B2">WEEKLY VELOCITY CURVE  ·  LAST 40 WEEKS (SQRT-SCALED)</text>
+    <text x="1144" y="178" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.2" fill="#22D3EE">PEAK WEEK: 1,077 contribs</text>
+
+    <!-- Area + Guides + Smooth Spline -->
+    <line x1="56" y1="200.0" x2="1144" y2="200.0" stroke="#1C243B" stroke-dasharray="3 6" stroke-width="1"/><line x1="56" y1="231.0" x2="1144" y2="231.0" stroke="#1C243B" stroke-dasharray="3 6" stroke-width="1"/><line x1="56" y1="262.0" x2="1144" y2="262.0" stroke="#1C243B" stroke-dasharray="3 6" stroke-width="1"/>
+    <path d="M 56.00 262.00 C 62.14 262.00, 71.62 262.00, 83.90 262.00 C 96.17 262.00, 99.52 263.66, 111.79 262.00 C 124.07 260.34, 127.42 254.44, 139.69 254.44 C 151.97 254.44, 155.31 260.34, 167.59 262.00 C 179.86 263.66, 183.21 262.72, 195.49 262.00 C 207.76 261.28, 211.11 260.11, 223.38 258.73 C 235.66 257.35, 239.01 255.01, 251.28 255.73 C 263.56 256.45, 266.90 260.62, 279.18 262.00 C 291.45 263.38, 294.80 262.00, 307.08 262.00 C 319.35 262.00, 322.70 262.00, 334.97 262.00 C 347.25 262.00, 350.60 262.00, 362.87 262.00 C 375.15 262.00, 378.49 262.00, 390.77 262.00 C 403.04 262.00, 406.39 262.00, 418.67 262.00 C 430.94 262.00, 434.29 262.00, 446.56 262.00 C 458.84 262.00, 462.19 262.93, 474.46 262.00 C 486.74 261.07, 490.08 260.66, 502.36 257.78 C 514.63 254.90, 517.98 249.89, 530.26 248.91 C 542.53 247.94, 545.88 250.46, 558.15 253.34 C 570.43 256.22, 573.78 260.10, 586.05 262.00 C 598.33 263.90, 601.67 262.00, 613.95 262.00 C 626.22 262.00, 629.57 262.00, 641.85 262.00 C 654.12 262.00, 657.47 262.00, 669.74 262.00 C 682.02 262.00, 685.37 262.00, 697.64 262.00 C 709.92 262.00, 713.26 262.72, 725.54 262.00 C 737.81 261.28, 741.16 261.64, 753.44 258.73 C 765.71 255.82, 769.06 248.06, 781.33 248.78 C 793.61 249.50, 796.96 259.09, 809.23 262.00 C 821.51 264.91, 824.85 262.00, 837.13 262.00 C 849.40 262.00, 852.75 263.44, 865.03 262.00 C 877.30 260.56, 880.65 255.46, 892.92 255.46 C 905.20 255.46, 908.55 260.56, 920.82 262.00 C 933.10 263.44, 936.44 262.42, 948.72 262.00 C 960.99 261.58, 964.34 268.61, 976.62 260.11 C 988.89 251.61, 992.24 225.04, 1004.51 223.37 C 1016.79 221.71, 1020.14 245.87, 1032.41 252.55 C 1044.69 259.24, 1048.03 265.33, 1060.31 253.77 C 1072.58 242.20, 1075.93 204.85, 1088.21 200.00 C 1100.48 195.15, 1103.83 220.60, 1116.10 231.71 C 1128.38 242.83, 1137.86 246.37, 1144.00 250.51 L 1144.00 262.00 L 56.00 262.00 Z" fill="url(#waveArea)"/>
+    <path id="velocityPath" d="M 56.00 262.00 C 62.14 262.00, 71.62 262.00, 83.90 262.00 C 96.17 262.00, 99.52 263.66, 111.79 262.00 C 124.07 260.34, 127.42 254.44, 139.69 254.44 C 151.97 254.44, 155.31 260.34, 167.59 262.00 C 179.86 263.66, 183.21 262.72, 195.49 262.00 C 207.76 261.28, 211.11 260.11, 223.38 258.73 C 235.66 257.35, 239.01 255.01, 251.28 255.73 C 263.56 256.45, 266.90 260.62, 279.18 262.00 C 291.45 263.38, 294.80 262.00, 307.08 262.00 C 319.35 262.00, 322.70 262.00, 334.97 262.00 C 347.25 262.00, 350.60 262.00, 362.87 262.00 C 375.15 262.00, 378.49 262.00, 390.77 262.00 C 403.04 262.00, 406.39 262.00, 418.67 262.00 C 430.94 262.00, 434.29 262.00, 446.56 262.00 C 458.84 262.00, 462.19 262.93, 474.46 262.00 C 486.74 261.07, 490.08 260.66, 502.36 257.78 C 514.63 254.90, 517.98 249.89, 530.26 248.91 C 542.53 247.94, 545.88 250.46, 558.15 253.34 C 570.43 256.22, 573.78 260.10, 586.05 262.00 C 598.33 263.90, 601.67 262.00, 613.95 262.00 C 626.22 262.00, 629.57 262.00, 641.85 262.00 C 654.12 262.00, 657.47 262.00, 669.74 262.00 C 682.02 262.00, 685.37 262.00, 697.64 262.00 C 709.92 262.00, 713.26 262.72, 725.54 262.00 C 737.81 261.28, 741.16 261.64, 753.44 258.73 C 765.71 255.82, 769.06 248.06, 781.33 248.78 C 793.61 249.50, 796.96 259.09, 809.23 262.00 C 821.51 264.91, 824.85 262.00, 837.13 262.00 C 849.40 262.00, 852.75 263.44, 865.03 262.00 C 877.30 260.56, 880.65 255.46, 892.92 255.46 C 905.20 255.46, 908.55 260.56, 920.82 262.00 C 933.10 263.44, 936.44 262.42, 948.72 262.00 C 960.99 261.58, 964.34 268.61, 976.62 260.11 C 988.89 251.61, 992.24 225.04, 1004.51 223.37 C 1016.79 221.71, 1020.14 245.87, 1032.41 252.55 C 1044.69 259.24, 1048.03 265.33, 1060.31 253.77 C 1072.58 242.20, 1075.93 204.85, 1088.21 200.00 C 1100.48 195.15, 1103.83 220.60, 1116.10 231.71 C 1128.38 242.83, 1137.86 246.37, 1144.00 250.51" fill="none" stroke="url(#waveStroke)" stroke-width="2.6" stroke-linecap="round" class="wave-draw"/>
+
+    <!-- Peak Week Pulsing Beacon -->
+    <circle cx="1088.21" cy="200.00" r="5" fill="none" stroke="#FB7185" stroke-width="1.6" class="beacon"/>
+    <circle cx="1088.21" cy="200.00" r="4.2" fill="#FB7185" stroke="#06070C" stroke-width="1.5"/>
+
+    <!-- Traveling Luminous Comet Dot Along Curve (Pure SMIL animateMotion) -->
+    <circle r="11" fill="url(#cometGlow)">
+      <animateMotion dur="7.5s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#velocityPath"/>
+      </animateMotion>
+    </circle>
+    <circle r="3.2" fill="#FFFFFF">
+      <animateMotion dur="7.5s" repeatCount="indefinite" rotate="auto">
+        <mpath href="#velocityPath"/>
+      </animateMotion>
+    </circle>
+
+    <!-- Subtle Bottom Axis Caption -->
+    <text x="56" y="280" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="9.5" fill="#4D5875">40W AGO</text>
+    <text x="600" y="280" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="9.5" fill="#4D5875">9 PUBLIC REPOS  ·  1 STAR(S)  ·  AUTO-UPDATED DAILY</text>
+    <text x="1144" y="280" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="9.5" fill="#4D5875">TODAY</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="none" stroke="#1C243B" stroke-width="1.2"/>
+</svg>
