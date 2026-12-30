@@ -44,7 +44,7 @@ motto: "Turning campus problems into apps"
 - 🌱 Exploring **Kotlin, TypeScript & modern web**
 - 👯 Open to **Android, Web & Open Source** collabs
 - 💬 Ask me about **Kotlin, Android, TS, JS**
-- 📫 vibhansh0406@gmail.com
+- 📫 vvibhansh@gmail.com
 - ⚡ Fun fact: I ship things that solve real campus problems
 
 ---
@@ -121,13 +121,43 @@ motto: "Turning campus problems into apps"
 
 ---
 
+## 😂 Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=First%2C+solve+the+problem.+Then%2C+write+the+code.&author=John+Johnson" alt="quote" />
+</p>
+
+## 📈 Profile Summary Card
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vibhansh0406&theme=radical" alt="profile details" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vibhansh0406&theme=radical" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vibhansh0406&theme=radical" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vibhansh0406&theme=radical" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vibhansh0406&theme=radical&utcOffset=5.5" />
+</p>
+
+## 🎮 Play Snake on my profile
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/output/github-contribution-grid-snake-dark.svg" alt="snake dark" />
+</p>
+
+---
+
 ## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://github.com/vibhansh0406"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/vibhansh0406"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/vibhansh.x"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://twitter.com/vibhansh0406"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-  <a href="mailto:vibhansh0406@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:vvibhansh@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <!-- FOOTER -->
