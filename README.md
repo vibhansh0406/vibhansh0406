@@ -1,58 +1,104 @@
-<!-- Header -->
-<h1 align="center">Hi 👋, I'm Vibhansh</h1>
-<h3 align="center">A passionate developer building things that matter</h3>
+<!-- HEADER BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:58a6ff,100:bc8cff&height=220&section=header&text=VIBHANSH&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20Android%20%26%20Web&descSize=18&descAlignY=65" alt="header" />
+</p>
+
+<!-- TYPING SVG -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=800&color=BC8CFF&center=true&vCenter=true&width=620&lines=%E2%9A%A1+Building+CampusOne+for+HNBGU+students;%F0%9F%9A%80+Kotlin+%7C+TypeScript+%7C+Web+Stacks;%F0%9F%8C%90+Turning+campus+problems+into+apps;%F0%9F%94%A5+Always+learning%2C+always+shipping" alt="Typing" />
+</p>
+
+<!-- BADGES -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vibhansh0406&label=PROFILE+VIEWS&color=bc8cff&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/vibhansh0406?label=FOLLOWERS&style=for-the-badge&color=58a6ff" />
+  <img src="https://img.shields.io/github/stars/vibhansh0406?label=STARS&style=for-the-badge&color=ff6e96" />
+</p>
+
+<!-- ASCII ART -->
+<p align="center">
+  <pre>
+   ██╗   ██╗██╗██████╗ ██╗  ██╗ █████╗ ███╗   ██╗███████╗██╗  ██╗
+   ██║   ██║██║██╔══██╗██║  ██║██╔══██╗████╗  ██║██╔════╝██║  ██║
+   ██║   ██║██║██████╔╝███████║███████║██╔██╗ ██║███████╗███████║
+   ╚██╗ ██╔╝██║██╔══██╗██╔══██║██╔══██║██║╚██╗██║╚════██║██╔══██║
+    ╚████╔╝ ██║██████╔╝██║  ██║██║  ██║██║ ╚████║███████║██║  ██║
+     ╚═══╝  ╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝
+  </pre>
+</p>
+
+---
+
+## 🧑‍💻 About Me
+
+```yaml
+name: Vibhansh
+role: Full-Stack Developer
+focus: [Android, Web, Open Source]
+current_project: CampusOne (offline-first Android campus companion for HNBGU)
+learning: [Kotlin, TypeScript, Modern Web Stacks]
+motto: "Turning campus problems into apps"
+```
+
+- 🔭 Building **CampusOne** — attendance, timetable, notices, notes, exams, events, Lost & Found (English + Hindi)
+- 🌱 Exploring **Kotlin, TypeScript & modern web**
+- 👯 Open to **Android, Web & Open Source** collabs
+- 💬 Ask me about **Kotlin, Android, TS, JS**
+- 📫 vibhansh0406@gmail.com
+- ⚡ Fun fact: I ship things that solve real campus problems
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="center">
-  <a href="https://github.com/vibhansh0406">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=440&lines=Full-Stack+Developer;Android+%26+Web+Enthusiast;Open+Source+Contributor;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,ts,js,html,css,react,nextjs,nodejs,git,github,vscode,figma,firebase&perline=8&theme=dark" alt="stack" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=vibhansh0406&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=bc8cff&icon_color=ff6e96&text_color=c9d1d9&ring_color=bc8cff" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vibhansh0406&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=bc8cff&text_color=c9d1d9" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vibhansh0406&theme=radical&hide_border=true&background=0d1117&ring=bc8cff&fire=ff6e96&currStreakLabel=bc8cff&sideLabels=c9d1d9" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vibhansh0406&theme=react-dark&hide_border=true&bg_color=0d1117&color=bc8cff&line=ff6e96&point=ffffff&area=true" />
+</p>
+
+---
+
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=vibhansh0406&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/vibhansh0406/HNBGU_app">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vibhansh0406&repo=HNBGU_app&theme=radical&hide_border=true&bg_color=0d1117&title_color=bc8cff&text_color=c9d1d9&icon_color=ff6e96" />
+  </a>
+  <a href="https://github.com/vibhansh0406/Social-">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vibhansh0406&repo=Social-&theme=radical&hide_border=true&bg_color=0d1117&title_color=bc8cff&text_color=c9d1d9&icon_color=ff6e96" />
   </a>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vibhansh0406&label=Profile%20Views&color=58a6ff&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/vibhansh0406?label=Followers&style=flat-square&color=58a6ff" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/vibhansh0406?label=Stars&style=flat-square&color=58a6ff" alt="Stars" />
-</p>
-
----
-
-### 🧑‍💻 About Me
-
-- 🔭 Currently building **CampusOne** — an offline-first Android campus companion for HNBGU students
-- 🌱 Exploring **Kotlin, TypeScript, and modern web stacks**
-- 👯 Open to collaborating on **Android, Web & Open Source projects**
-- 💬 Ask me about **Kotlin, Android, TypeScript, JavaScript**
-- 📫 Reach me at: **vibhansh0406@gmail.com** *(update this)*
-- ⚡ Fun fact: I love turning campus problems into apps
-
----
-
-### 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,ts,js,html,css,react,nodejs,git,github,vscode,figma&perline=7" alt="Tech stack" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vibhansh0406&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vibhansh0406&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vibhansh0406&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vibhansh0406&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff" alt="Activity graph" />
-</p>
-
----
-
-### 🚀 Featured Projects
 
 | Project | Description | Tech |
 |---------|-------------|------|
@@ -63,19 +109,30 @@
 
 ---
 
-### 🤝 Connect With Me
+## 🐍 Contribution Snake
 
 <p align="center">
-  <a href="https://github.com/vibhansh0406"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/vibhansh0406"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://twitter.com/vibhansh0406"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
-  <a href="mailto:vibhansh0406@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/output/github-contribution-grid-snake.svg" />
+    <img alt="snake" src="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ---
 
+## 🤝 Connect With Me
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=58a6ff&height=100&section=footer" alt="Footer wave" />
+  <a href="https://github.com/vibhansh0406"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/vibhansh0406"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/vibhansh0406"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <a href="mailto:vibhansh0406@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<!-- FOOTER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bc8cff,50:58a6ff,100:0d1117&height=120&section=footer" />
 </p>
 
 <p align="center"><i>"Code is like humor. When you have to explain it, it's bad." — Cory House</i></p>
