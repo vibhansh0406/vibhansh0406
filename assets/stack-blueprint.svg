@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" fill="none">
+  <defs>
+    <clipPath id="sbClip"><rect x="0.5" y="0.5" width="1199" height="287" rx="4"/></clipPath>
+    <clipPath id="sbBarClip"><rect x="636" y="102" width="508" height="10" rx="2"/></clipPath>
+    <pattern id="sbGrid_minor" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#accade" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <pattern id="sbGrid" width="96" height="96" patternUnits="userSpaceOnUse">
+      <rect width="96" height="96" fill="url(#sbGrid_minor)"/>
+      <circle cx="0" cy="0" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+      <circle cx="96" cy="0" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+      <circle cx="0" cy="96" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+      <circle cx="96" cy="96" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+    </pattern>
+    <linearGradient id="sbSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff6e8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff6e8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#fff6e8" stop-opacity="0"/>
+    </linearGradient>
+    <path id="aiBus0" d="M 160 99 L 200 99 L 200 162 L 246 162"/><path id="aiBus1" d="M 160 141 L 214 141 L 214 162 L 246 162"/><path id="aiBus2" d="M 160 183 L 200 183 L 200 162 L 246 162"/><path id="aiBus3" d="M 160 225 L 214 225 L 214 162 L 246 162"/><path id="appBus0" d="M 454 99 L 414 99 L 414 162 L 368 162"/><path id="appBus1" d="M 454 141 L 400 141 L 400 162 L 368 162"/><path id="appBus2" d="M 454 183 L 414 183 L 414 162 L 368 162"/><path id="appBus3" d="M 454 225 L 400 225 L 400 162 L 368 162"/>
+  </defs>
+
+  <style>
+    .chip-pulse {
+      animation: chipP 3.2s ease-in-out infinite alternate;
+    }
+    @keyframes chipP {
+      0%   { stroke-opacity: 0.65; }
+      100% { stroke-opacity: 1; }
+    }
+    .sb-sheen {
+      animation: sbs 5.2s ease-in-out infinite;
+    }
+    @keyframes sbs {
+      0%   { transform: translateX(516px); opacity: 0; }
+      18%  { opacity: 1; }
+      66%  { transform: translateX(1164px); opacity: 1; }
+      72%  { opacity: 0; }
+      100% { transform: translateX(1164px); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#sbClip)">
+    <rect width="1200" height="288" fill="#171f24"/>
+    <rect width="1200" height="288" fill="url(#sbGrid)"/>
+
+    <!-- Header -->
+    <g font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="550">
+      <text x="56" y="38" fill="#fff6e8">Lab Architecture</text>
+      <text x="178" y="38" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10.2" fill="#a5c4d2" fill-opacity="0.72" letter-spacing="1">//  AI RESEARCH + ANDROID / WEB STACK</text>
+      <text x="1144" y="38" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" fill="#a5c4d2" fill-opacity="0.6" letter-spacing="1.4">03 / SYSTEM</text>
+    </g>
+    <line x1="56" y1="52" x2="1144" y2="52" stroke="#4e4e4b" stroke-width="1"/>
+
+    <!-- Center Divider -->
+    <line x1="598" y1="68" x2="598" y2="262" stroke="#4e4e4b" stroke-width="1" stroke-dasharray="3 5"/>
+
+    <!-- Bus Labels -->
+    <text x="56" y="75" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="9.2" fill="#ffb478" letter-spacing="1.2">AI &amp; LOCAL MODELS</text>
+    <text x="558" y="75" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="9.2" fill="#a3ccff" letter-spacing="1.2">APPS &amp; WEB SYSTEMS</text>
+
+    <!-- PCB Bus Traces + Signal Packets -->
+    <path d="M 160 99 L 200 99 L 200 162 L 246 162" fill="none" stroke="#f44610" stroke-opacity="0.52" stroke-width="1.3"/><circle r="2.8" fill="#ffb478"><animateMotion dur="3.4s" begin="0.0s" repeatCount="indefinite"><mpath href="#aiBus0"/></animateMotion></circle><rect x="56" y="86" width="104" height="26" rx="4" fill="#1d272e" stroke="#f44610" stroke-opacity="0.55" stroke-width="1"/><circle cx="68" cy="99" r="2.8" fill="#f44610"/><text x="79" y="103" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" font-weight="600" fill="#fff6e8">Veda-8B</text><path d="M 160 141 L 214 141 L 214 162 L 246 162" fill="none" stroke="#f44610" stroke-opacity="0.52" stroke-width="1.3"/><circle r="2.8" fill="#ffb478"><animateMotion dur="3.8s" begin="-0.9s" repeatCount="indefinite"><mpath href="#aiBus1"/></animateMotion></circle><rect x="56" y="128" width="104" height="26" rx="4" fill="#1d272e" stroke="#f44610" stroke-opacity="0.55" stroke-width="1"/><circle cx="68" cy="141" r="2.8" fill="#f44610"/><text x="79" y="145" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" font-weight="600" fill="#fff6e8">GGUF / llama</text><path d="M 160 183 L 200 183 L 200 162 L 246 162" fill="none" stroke="#f44610" stroke-opacity="0.52" stroke-width="1.3"/><circle r="2.8" fill="#ffb478"><animateMotion dur="4.2s" begin="-1.8s" repeatCount="indefinite"><mpath href="#aiBus2"/></animateMotion></circle><rect x="56" y="170" width="104" height="26" rx="4" fill="#1d272e" stroke="#f44610" stroke-opacity="0.55" stroke-width="1"/><circle cx="68" cy="183" r="2.8" fill="#f44610"/><text x="79" y="187" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" font-weight="600" fill="#fff6e8">Python</text><path d="M 160 225 L 214 225 L 214 162 L 246 162" fill="none" stroke="#f44610" stroke-opacity="0.52" stroke-width="1.3"/><circle r="2.8" fill="#ffb478"><animateMotion dur="4.6s" begin="-2.7s" repeatCount="indefinite"><mpath href="#aiBus3"/></animateMotion></circle><rect x="56" y="212" width="104" height="26" rx="4" fill="#1d272e" stroke="#f44610" stroke-opacity="0.55" stroke-width="1"/><circle cx="68" cy="225" r="2.8" fill="#f44610"/><text x="79" y="229" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" font-weight="600" fill="#fff6e8">Reasoning</text><path d="M 454 99 L 414 99 L 414 162 L 368 162" fill="none" stroke="#8da6ff" stroke-opacity="0.5" stroke-width="1.3"/><circle r="2.8" fill="#b1d7ff"><animateMotion dur="3.6s" begin="0.0s" repeatCount="indefinite"><mpath href="#appBus0"/></animateMotion></circle><rect x="454" y="86" width="104" height="26" rx="4" fill="#1d272e" stroke="#8da6ff" stroke-opacity="0.52" stroke-width="1"/><circle cx="466" cy="99" r="2.8" fill="#8da6ff"/><text x="477" y="103" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" font-weight="600" fill="#fff6e8">Kotlin</text><path d="M 454 141 L 400 141 L 400 162 L 368 162" fill="none" stroke="#8da6ff" stroke-opacity="0.5" stroke-width="1.3"/><circle r="2.8" fill="#b1d7ff"><animateMotion dur="4.0s" begin="-0.8s" repeatCount="indefinite"><mpath href="#appBus1"/></animateMotion></circle><rect x="454" y="128" width="104" height="26" rx="4" fill="#1d272e" stroke="#8da6ff" stroke-opacity="0.52" stroke-width="1"/><circle cx="466" cy="141" r="2.8" fill="#8da6ff"/><text x="477" y="145" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" font-weight="600" fill="#fff6e8">Android</text><path d="M 454 183 L 414 183 L 414 162 L 368 162" fill="none" stroke="#8da6ff" stroke-opacity="0.5" stroke-width="1.3"/><circle r="2.8" fill="#b1d7ff"><animateMotion dur="4.4s" begin="-1.6s" repeatCount="indefinite"><mpath href="#appBus2"/></animateMotion></circle><rect x="454" y="170" width="104" height="26" rx="4" fill="#1d272e" stroke="#8da6ff" stroke-opacity="0.52" stroke-width="1"/><circle cx="466" cy="183" r="2.8" fill="#8da6ff"/><text x="477" y="187" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" font-weight="600" fill="#fff6e8">TypeScript</text><path d="M 454 225 L 400 225 L 400 162 L 368 162" fill="none" stroke="#8da6ff" stroke-opacity="0.5" stroke-width="1.3"/><circle r="2.8" fill="#b1d7ff"><animateMotion dur="4.8s" begin="-2.4s" repeatCount="indefinite"><mpath href="#appBus3"/></animateMotion></circle><rect x="454" y="212" width="104" height="26" rx="4" fill="#1d272e" stroke="#8da6ff" stroke-opacity="0.52" stroke-width="1"/><circle cx="466" cy="225" r="2.8" fill="#8da6ff"/><text x="477" y="229" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" font-weight="600" fill="#fff6e8">PLpgSQL</text>
+
+    <!-- Central VEDA LAB IC Chip -->
+    <g>
+      <rect x="246" y="114" width="122" height="96" rx="6" fill="#101518" stroke="#fff6e8" stroke-opacity="0.45" stroke-width="1.3" class="chip-pulse"/>
+      <!-- IC Corner Pin Markers -->
+      <rect x="255" y="108" width="12" height="6" rx="1" fill="#a5c4d2" fill-opacity="0.45"/>
+      <rect x="281" y="108" width="12" height="6" rx="1" fill="#a5c4d2" fill-opacity="0.45"/>
+      <rect x="307" y="108" width="12" height="6" rx="1" fill="#a5c4d2" fill-opacity="0.45"/>
+      <rect x="333" y="108" width="12" height="6" rx="1" fill="#a5c4d2" fill-opacity="0.45"/>
+      <rect x="255" y="210" width="12" height="6" rx="1" fill="#a5c4d2" fill-opacity="0.45"/>
+      <rect x="281" y="210" width="12" height="6" rx="1" fill="#a5c4d2" fill-opacity="0.45"/>
+      <rect x="307" y="210" width="12" height="6" rx="1" fill="#a5c4d2" fill-opacity="0.45"/>
+      <rect x="333" y="210" width="12" height="6" rx="1" fill="#a5c4d2" fill-opacity="0.45"/>
+
+      <circle cx="258" cy="126" r="3" fill="#f44610"/>
+      <text x="307" y="158" text-anchor="middle" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="600" fill="#fff6e8" letter-spacing="-0.8">VEDA</text>
+      <text x="307" y="180" text-anchor="middle" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="600" fill="#ffb478" letter-spacing="-0.8">LAB</text>
+      <text x="307" y="198" text-anchor="middle" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="7.8" fill="#a5c4d2" letter-spacing="1.2">REV 2026</text>
+    </g>
+
+    <!-- Right Side Codebase Composition -->
+    <text x="636" y="82" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" fill="#a5c4d2" fill-opacity="0.82" letter-spacing="1.2">LIVE CODEBASE COMPOSITION (PUBLIC REPOS)</text>
+    <text x="1144" y="82" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" fill="#ffb478">8 languages</text>
+
+    <g clip-path="url(#sbBarClip)">
+      <rect x="636" y="102" width="508" height="10" fill="#29353d"/>
+      <rect x="636.00" y="102" width="288.83" height="10" fill="#f44610"/><rect x="924.83" y="102" width="68.96" height="10" fill="#ffb478"/><rect x="993.78" y="102" width="64.96" height="10" fill="#8da6ff"/><rect x="1058.74" y="102" width="34.96" height="10" fill="#e0e5f0"/><rect x="1093.70" y="102" width="23.79" height="10" fill="#ffd098"/><rect x="1117.49" y="102" width="26.51" height="10" fill="#5f84ff"/>
+      <rect x="0" y="98" width="100" height="18" fill="url(#sbSheen)" class="sb-sheen"/>
+    </g>
+
+    
+      <g>
+        <rect x="636" y="140" width="8" height="8" rx="1.5" fill="#f44610"/>
+        <text x="651" y="148" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="550" fill="#fff6e8">Kotlin</text>
+        <text x="876" y="148" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="11" font-weight="600" fill="#f44610">56.9%</text>
+        <rect x="636" y="158" width="240" height="4" rx="2" fill="#29353d"/>
+        <rect x="636" y="158" width="136.45" height="4" rx="2" fill="#f44610"/>
+      </g>
+      <g>
+        <rect x="900" y="140" width="8" height="8" rx="1.5" fill="#ffb478"/>
+        <text x="915" y="148" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="550" fill="#fff6e8">Python</text>
+        <text x="1140" y="148" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="11" font-weight="600" fill="#ffb478">13.6%</text>
+        <rect x="900" y="158" width="240" height="4" rx="2" fill="#29353d"/>
+        <rect x="900" y="158" width="32.58" height="4" rx="2" fill="#ffb478"/>
+      </g>
+      <g>
+        <rect x="636" y="182" width="8" height="8" rx="1.5" fill="#8da6ff"/>
+        <text x="651" y="190" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="550" fill="#fff6e8">PLpgSQL</text>
+        <text x="876" y="190" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="11" font-weight="600" fill="#8da6ff">12.8%</text>
+        <rect x="636" y="200" width="240" height="4" rx="2" fill="#29353d"/>
+        <rect x="636" y="200" width="30.69" height="4" rx="2" fill="#8da6ff"/>
+      </g>
+      <g>
+        <rect x="900" y="182" width="8" height="8" rx="1.5" fill="#e0e5f0"/>
+        <text x="915" y="190" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="550" fill="#fff6e8">HTML</text>
+        <text x="1140" y="190" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="11" font-weight="600" fill="#e0e5f0">6.9%</text>
+        <rect x="900" y="200" width="240" height="4" rx="2" fill="#29353d"/>
+        <rect x="900" y="200" width="16.52" height="4" rx="2" fill="#e0e5f0"/>
+      </g>
+      <g>
+        <rect x="636" y="224" width="8" height="8" rx="1.5" fill="#ffd098"/>
+        <text x="651" y="232" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="550" fill="#fff6e8">JavaScript</text>
+        <text x="876" y="232" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="11" font-weight="600" fill="#ffd098">4.7%</text>
+        <rect x="636" y="242" width="240" height="4" rx="2" fill="#29353d"/>
+        <rect x="636" y="242" width="11.24" height="4" rx="2" fill="#ffd098"/>
+      </g>
+      <g>
+        <rect x="900" y="224" width="8" height="8" rx="1.5" fill="#5f84ff"/>
+        <text x="915" y="232" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="550" fill="#fff6e8">TypeScript</text>
+        <text x="1140" y="232" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="11" font-weight="600" fill="#5f84ff">3.4%</text>
+        <rect x="900" y="242" width="240" height="4" rx="2" fill="#29353d"/>
+        <rect x="900" y="242" width="8.20" height="4" rx="2" fill="#5f84ff"/>
+      </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="287" rx="4" fill="none" stroke="#4e4e4b" stroke-width="1"/>
+</svg>

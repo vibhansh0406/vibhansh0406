@@ -1,69 +1,85 @@
-<!-- VEDA LAB // CINEMATIC MOTION-GRAPHICS PROFILE -->
+<!-- VEDA LAB // EDITORIAL MOTION-GRAPHICS GITHUB PROFILE -->
 
 <p align="center">
-  <img src="./assets/hero.svg" alt="Vibhansh — Full-Stack & Android Engineer" width="100%" />
+  <a href="https://vedalab.pages.dev/">
+    <img src="./assets/hero.svg" alt="Veda Lab — Independent AI research and Android development" width="100%" />
+  </a>
 </p>
 
-<!-- QUICK LINKS STRIP -->
+<!-- NAVIGATION STRIP (VEDA LAB PALETTE) -->
 <p align="center">
-  <a href="https://github.com/vibhansh0406">
-    <img src="https://img.shields.io/badge/GITHUB-0B0E18?style=for-the-badge&logo=github&logoColor=A78BFA" alt="GitHub" />
+  <a href="https://vedalab.pages.dev/">
+    <img src="https://img.shields.io/badge/VEDA_LAB-141412?style=for-the-badge&logo=vercel&logoColor=F44610" alt="Veda Lab Website" />
   </a>
-  <a href="https://www.instagram.com/vibhansh.x">
-    <img src="https://img.shields.io/badge/INSTAGRAM-0B0E18?style=for-the-badge&logo=instagram&logoColor=FB7185" alt="Instagram" />
+  <a href="https://vedalab.pages.dev/veda-8b/">
+    <img src="https://img.shields.io/badge/VEDA--8B-F44610?style=for-the-badge&logo=ollama&logoColor=F7F6F1" alt="Veda-8B" />
   </a>
-  <a href="https://twitter.com/vibhansh0406">
-    <img src="https://img.shields.io/badge/TWITTER-0B0E18?style=for-the-badge&logo=x&logoColor=22D3EE" alt="Twitter" />
+  <a href="https://github.com/vibhansh0406/HNBGU_app">
+    <img src="https://img.shields.io/badge/CAMPUSONE-354EE4?style=for-the-badge&logo=android&logoColor=F7F6F1" alt="CampusOne" />
+  </a>
+  <a href="https://huggingface.co/vibhansh">
+    <img src="https://img.shields.io/badge/HUGGING_FACE-171F24?style=for-the-badge&logo=huggingface&logoColor=FFB478" alt="Hugging Face" />
+  </a>
+  <a href="https://instagram.com/vibhansh.x">
+    <img src="https://img.shields.io/badge/INSTAGRAM-141412?style=for-the-badge&logo=instagram&logoColor=F7F6F1" alt="Instagram" />
   </a>
   <a href="mailto:vvibhansh@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-0B0E18?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-141412?style=for-the-badge&logo=gmail&logoColor=F44610" alt="Email" />
   </a>
 </p>
 
 <br />
 
-<!-- LIVE MISSION TELEMETRY & VELOCITY WAVE (AUTO-UPDATED DAILY) -->
+<!-- 01 & 02 / FLAGSHIP WORK — DARK DRAFTING BOARD -->
 <p align="center">
-  <img src="./assets/telemetry.svg" alt="Mission Telemetry & Weekly Velocity Curve" width="100%" />
-</p>
-
-<br />
-
-<!-- ORBITAL TECH CONSTELLATION & LIVE LANGUAGE DNA -->
-<p align="center">
-  <img src="./assets/stack-orbit.svg" alt="Orbital Tech Stack & Live Language Breakdown" width="100%" />
-</p>
-
-<br />
-
-<!-- SELECTED WORK — CLICKABLE ANIMATED PROJECT SHOWCASE -->
-<p align="center">
+  <a href="https://vedalab.pages.dev/veda-8b/">
+    <img src="./assets/card-veda8b.svg" alt="Veda-8B — Open-weight language model" width="49.2%" />
+  </a>
   <a href="https://github.com/vibhansh0406/HNBGU_app">
-    <img src="./assets/card-campusone.svg" alt="CampusOne — HNBGU_app" width="49%" />
-  </a>
-  <a href="https://github.com/vibhansh0406/LastWave-Native">
-    <img src="./assets/card-lastwave.svg" alt="LastWave Native" width="49%" />
+    <img src="./assets/card-campusone.svg" alt="CampusOne — Android campus companion for HNBGU" width="49.2%" />
   </a>
 </p>
+
+<br />
+
+<!-- LIVE LAB TELEMETRY — WARM PAPER EDITORIAL LEDGER (AUTO-UPDATED DAILY) -->
+<p align="center">
+  <img src="./assets/telemetry.svg" alt="Veda Lab Telemetry & Weekly Shipping Velocity" width="100%" />
+</p>
+
+<br />
+
+<!-- 03 / LAB ARCHITECTURE — DUAL-BUS PCB & CODEBASE DNA -->
+<p align="center">
+  <img src="./assets/stack-blueprint.svg" alt="Veda Lab PCB Stack Architecture & Codebase Composition" width="100%" />
+</p>
+
+<br />
+
+<!-- CONTRIBUTION ACTIVITY — WARM PAPER MATRIX -->
+<p align="center">
+  <img src="./assets/heatmap-matrix.svg" alt="Contribution Activity Matrix" width="100%" />
+</p>
+
+<br />
+
+<!-- ARCHIVE PRINTS — STONE & SLATE -->
 <p align="center">
   <a href="https://github.com/vibhansh0406/Social-">
-    <img src="./assets/card-social.svg" alt="Social-" width="49%" />
+    <img src="./assets/archive-social.svg" alt="Social- — TypeScript web app" width="49.2%" />
   </a>
   <a href="https://github.com/vibhansh0406/Baghbaan">
-    <img src="./assets/card-baghbaan.svg" alt="Baghbaan" width="49%" />
+    <img src="./assets/archive-baghbaan.svg" alt="Baghbaan — JavaScript creative build" width="49.2%" />
   </a>
 </p>
 
-<br />
-
-<!-- NEON OBSIDIAN CONTRIBUTION PULSE MATRIX -->
 <p align="center">
-  <img src="./assets/heatmap-matrix.svg" alt="Contribution Pulse Matrix" width="100%" />
+  <sub>Also exploring Android audio via fork <a href="https://github.com/vibhansh0406/LastWave-Native"><b>LastWave-Native</b></a> · Independent student lab by <a href="https://vedalab.pages.dev/about/"><b>Vibhansh Bamnia</b></a></sub>
 </p>
 
-<!-- INTERACTIVE CONTRIBUTION SNAKE (KEPT CLEANLY, ONCE) -->
+<!-- COLLAPSIBLE CONTRIBUTION SNAKE -->
 <details align="center">
-  <summary><sub><b>▸ Watch Contribution Snake Animation</b></sub></summary>
+  <summary><sub><b>▸ Contribution Snake Animation</b></sub></summary>
   <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/output/github-contribution-grid-snake-dark.svg" />
@@ -74,7 +90,9 @@
 
 <br />
 
-<!-- KINETIC HORIZON FOOTER -->
+<!-- VEDA LAB FOOTER -->
 <p align="center">
-  <img src="./assets/footer.svg" alt="Build · Ship · Repeat — VEDA LAB" width="100%" />
+  <a href="https://vedalab.pages.dev/">
+    <img src="./assets/footer.svg" alt="© Veda Lab — Contact vvibhansh@gmail.com" width="100%" />
+  </a>
 </p>
