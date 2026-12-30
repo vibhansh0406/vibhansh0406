@@ -1,0 +1,44 @@
+name: Update Motion Profile Assets
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # Daily at 06:00 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate_assets.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate animated profile SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_assets.py
+
+      - name: Commit updated assets if changed
+        run: |
+          if git diff --quiet assets/ data/; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ data/
+          git commit -m "chore: refresh live motion-graphics profile SVGs"
+          git push
