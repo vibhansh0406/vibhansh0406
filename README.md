@@ -1,8 +1,8 @@
-<!-- VEDA LAB // EDITORIAL MOTION-GRAPHICS GITHUB PROFILE -->
+<!-- VEDA LAB // OFFICIAL GITHUB PROFILE -->
 
 <p align="center">
   <a href="https://vedalab.pages.dev/">
-    <img src="./assets/hero.svg" alt="Veda Lab — Independent AI research and Android development" width="100%" />
+    <img src="./assets/veda-hero.svg" alt="Veda Lab — Independent AI research and Android development" width="100%" />
   </a>
 </p>
 
@@ -33,10 +33,10 @@
 <!-- 01 & 02 / FLAGSHIP WORK — DARK DRAFTING BOARD -->
 <p align="center">
   <a href="https://vedalab.pages.dev/veda-8b/">
-    <img src="./assets/card-veda8b.svg" alt="Veda-8B — Open-weight language model" width="49.2%" />
+    <img src="./assets/veda-work-model.svg" alt="Veda-8B — Open-weight language model" width="49.2%" />
   </a>
   <a href="https://github.com/vibhansh0406/HNBGU_app">
-    <img src="./assets/card-campusone.svg" alt="CampusOne — Android campus companion for HNBGU" width="49.2%" />
+    <img src="./assets/veda-work-campus.svg" alt="CampusOne — Android campus companion for HNBGU" width="49.2%" />
   </a>
 </p>
 
@@ -44,21 +44,21 @@
 
 <!-- LIVE LAB TELEMETRY — WARM PAPER EDITORIAL LEDGER (AUTO-UPDATED DAILY) -->
 <p align="center">
-  <img src="./assets/telemetry.svg" alt="Veda Lab Telemetry & Weekly Shipping Velocity" width="100%" />
+  <img src="./assets/veda-telemetry.svg" alt="Veda Lab Telemetry & Weekly Shipping Velocity" width="100%" />
 </p>
 
 <br />
 
 <!-- 03 / LAB ARCHITECTURE — DUAL-BUS PCB & CODEBASE DNA -->
 <p align="center">
-  <img src="./assets/stack-blueprint.svg" alt="Veda Lab PCB Stack Architecture & Codebase Composition" width="100%" />
+  <img src="./assets/veda-architecture.svg" alt="Veda Lab PCB Stack Architecture & Codebase Composition" width="100%" />
 </p>
 
 <br />
 
 <!-- CONTRIBUTION ACTIVITY — WARM PAPER MATRIX -->
 <p align="center">
-  <img src="./assets/heatmap-matrix.svg" alt="Contribution Activity Matrix" width="100%" />
+  <img src="./assets/veda-activity.svg" alt="Contribution Activity Matrix" width="100%" />
 </p>
 
 <br />
@@ -66,10 +66,10 @@
 <!-- ARCHIVE PRINTS — STONE & SLATE -->
 <p align="center">
   <a href="https://github.com/vibhansh0406/Social-">
-    <img src="./assets/archive-social.svg" alt="Social- — TypeScript web app" width="49.2%" />
+    <img src="./assets/veda-archive-social.svg" alt="Social- — TypeScript web app" width="49.2%" />
   </a>
   <a href="https://github.com/vibhansh0406/Baghbaan">
-    <img src="./assets/archive-baghbaan.svg" alt="Baghbaan — JavaScript creative build" width="49.2%" />
+    <img src="./assets/veda-archive-baghbaan.svg" alt="Baghbaan — JavaScript creative build" width="49.2%" />
   </a>
 </p>
 
@@ -77,14 +77,14 @@
   <sub>Also exploring Android audio via fork <a href="https://github.com/vibhansh0406/LastWave-Native"><b>LastWave-Native</b></a> · Independent student lab by <a href="https://vedalab.pages.dev/about/"><b>Vibhansh Bamnia</b></a></sub>
 </p>
 
-<!-- COLLAPSIBLE CONTRIBUTION SNAKE -->
+<!-- COLLAPSIBLE CONTRIBUTION SNAKE (VEDA LAB PALETTE) -->
 <details align="center">
-  <summary><sub><b>▸ Contribution Snake Animation</b></sub></summary>
+  <summary><sub><b>▸ Contribution Snake Animation (Veda Lab Edition)</b></sub></summary>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/output/github-contribution-grid-snake-dark.svg" width="96%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/output/veda-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/output/veda-snake-light.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/output/veda-snake-dark.svg" width="96%" />
   </picture>
 </details>
 
@@ -93,6 +93,6 @@
 <!-- VEDA LAB FOOTER -->
 <p align="center">
   <a href="https://vedalab.pages.dev/">
-    <img src="./assets/footer.svg" alt="© Veda Lab — Contact vvibhansh@gmail.com" width="100%" />
+    <img src="./assets/veda-footer.svg" alt="© Veda Lab — Contact vvibhansh@gmail.com" width="100%" />
   </a>
 </p>

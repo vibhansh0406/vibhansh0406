@@ -15,13 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: generate snake svg
+      - name: generate veda-lab themed snake svg
         uses: Platane/snk@v3
         with:
           github_user_name: vibhansh0406
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/veda-snake-light.svg?palette=github-light&color_snake=%23141412&color_dots=%23e9e7df,%23ffd8bf,%23ff9e66,%23f44610,%23354ee4
+            dist/veda-snake-dark.svg?palette=github-dark&color_snake=%23f44610&color_dots=%231d272e,%235a2c1c,%23a8431b,%23f44610,%238da6ff
       - name: push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

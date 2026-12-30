@@ -1363,12 +1363,12 @@ def build_archive_cards() -> dict[str, str]:
     </g>'''
 
     return {
-        "archive-social.svg": build_archive_card(
+        "veda-archive-social.svg": build_archive_card(
             "soc", SLATE_PRINT, COBALT, "ARCHIVE · 01", "WEB APPLICATION", "Social-",
             "TypeScript-powered social experience with responsive UI flows.",
             "TypeScript · CSS · JavaScript", motif_social,
         ),
-        "archive-baghbaan.svg": build_archive_card(
+        "veda-archive-baghbaan.svg": build_archive_card(
             "bag", STONE, ORANGE, "ARCHIVE · 02", "CREATIVE BUILD", "Baghbaan",
             "Expressive JavaScript web build with lightweight motion craft.",
             "JavaScript · HTML · CSS", motif_baghbaan,
@@ -1568,13 +1568,13 @@ def main() -> None:
     metrics = compute_metrics(raw)
 
     outputs: dict[str, str] = {
-        "hero.svg": build_hero(metrics),
-        "card-veda8b.svg": build_card_veda8b(metrics),
-        "card-campusone.svg": build_card_campusone(metrics),
-        "telemetry.svg": build_telemetry(metrics),
-        "stack-blueprint.svg": build_stack_blueprint(metrics),
-        "heatmap-matrix.svg": build_heatmap(metrics),
-        "footer.svg": build_footer(metrics),
+        "veda-hero.svg": build_hero(metrics),
+        "veda-work-model.svg": build_card_veda8b(metrics),
+        "veda-work-campus.svg": build_card_campusone(metrics),
+        "veda-telemetry.svg": build_telemetry(metrics),
+        "veda-architecture.svg": build_stack_blueprint(metrics),
+        "veda-activity.svg": build_heatmap(metrics),
+        "veda-footer.svg": build_footer(metrics),
     }
     outputs.update(build_archive_cards())
 
