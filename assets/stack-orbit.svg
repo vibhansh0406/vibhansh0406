@@ -84,7 +84,7 @@
     <!-- Stacked Bar with Animated Shimmer -->
     <g clip-path="url(#barClip)">
       <rect x="610" y="100" width="534" height="12" fill="#141B2E"/>
-      <rect x="610.00" y="100" width="308.42" height="12" fill="#A78BFA"/><rect x="918.42" y="100" width="69.36" height="12" fill="#22D3EE"/><rect x="987.78" y="100" width="65.18" height="12" fill="#60A5FA"/><rect x="1052.96" y="100" width="37.33" height="12" fill="#FB7185"/><rect x="1090.29" y="100" width="25.40" height="12" fill="#FBBF24"/><rect x="1115.69" y="100" width="28.31" height="12" fill="#38BDF8"/>
+      <rect x="610.00" y="100" width="303.61" height="12" fill="#A78BFA"/><rect x="913.61" y="100" width="72.49" height="12" fill="#60A5FA"/><rect x="986.10" y="100" width="68.28" height="12" fill="#22D3EE"/><rect x="1054.38" y="100" width="36.75" height="12" fill="#FB7185"/><rect x="1091.12" y="100" width="25.01" height="12" fill="#FBBF24"/><rect x="1116.13" y="100" width="27.87" height="12" fill="#38BDF8"/>
       <rect x="0" y="96" width="120" height="20" fill="url(#barShimmer)" class="bar-sheen"/>
     </g>
 
@@ -93,44 +93,44 @@
       <g>
         <circle cx="616" cy="144" r="4.2" fill="#A78BFA"/>
         <text x="628" y="148" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#F4F6FB">Kotlin</text>
-        <text x="858" y="148" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#A78BFA">57.8%</text>
+        <text x="858" y="148" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#A78BFA">56.9%</text>
         <rect x="610" y="158" width="248" height="5" rx="2.5" fill="#141B2E"/>
-        <rect x="610" y="158" width="143.23" height="5" rx="2.5" fill="#A78BFA" class="bar-glow" style="animation-delay:0.0s"/>
+        <rect x="610" y="158" width="141.00" height="5" rx="2.5" fill="#A78BFA" class="bar-glow" style="animation-delay:0.0s"/>
       </g>
       <g>
-        <circle cx="892" cy="144" r="4.2" fill="#22D3EE"/>
-        <text x="904" y="148" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#F4F6FB">PLpgSQL</text>
-        <text x="1134" y="148" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#22D3EE">13.0%</text>
+        <circle cx="892" cy="144" r="4.2" fill="#60A5FA"/>
+        <text x="904" y="148" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#F4F6FB">Python</text>
+        <text x="1134" y="148" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#60A5FA">13.6%</text>
         <rect x="886" y="158" width="248" height="5" rx="2.5" fill="#141B2E"/>
-        <rect x="886" y="158" width="32.21" height="5" rx="2.5" fill="#22D3EE" class="bar-glow" style="animation-delay:-0.6s"/>
+        <rect x="886" y="158" width="33.66" height="5" rx="2.5" fill="#60A5FA" class="bar-glow" style="animation-delay:-0.6s"/>
       </g>
       <g>
-        <circle cx="616" cy="188" r="4.2" fill="#60A5FA"/>
-        <text x="628" y="192" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#F4F6FB">Python</text>
-        <text x="858" y="192" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#60A5FA">12.2%</text>
+        <circle cx="616" cy="188" r="4.2" fill="#22D3EE"/>
+        <text x="628" y="192" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#F4F6FB">PLpgSQL</text>
+        <text x="858" y="192" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#22D3EE">12.8%</text>
         <rect x="610" y="202" width="248" height="5" rx="2.5" fill="#141B2E"/>
-        <rect x="610" y="202" width="30.27" height="5" rx="2.5" fill="#60A5FA" class="bar-glow" style="animation-delay:-1.2s"/>
+        <rect x="610" y="202" width="31.71" height="5" rx="2.5" fill="#22D3EE" class="bar-glow" style="animation-delay:-1.2s"/>
       </g>
       <g>
         <circle cx="892" cy="188" r="4.2" fill="#FB7185"/>
         <text x="904" y="192" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#F4F6FB">HTML</text>
-        <text x="1134" y="192" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#FB7185">7.0%</text>
+        <text x="1134" y="192" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#FB7185">6.9%</text>
         <rect x="886" y="202" width="248" height="5" rx="2.5" fill="#141B2E"/>
-        <rect x="886" y="202" width="17.34" height="5" rx="2.5" fill="#FB7185" class="bar-glow" style="animation-delay:-1.8s"/>
+        <rect x="886" y="202" width="17.07" height="5" rx="2.5" fill="#FB7185" class="bar-glow" style="animation-delay:-1.8s"/>
       </g>
       <g>
         <circle cx="616" cy="232" r="4.2" fill="#FBBF24"/>
         <text x="628" y="236" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#F4F6FB">JavaScript</text>
-        <text x="858" y="236" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#FBBF24">4.8%</text>
+        <text x="858" y="236" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#FBBF24">4.7%</text>
         <rect x="610" y="246" width="248" height="5" rx="2.5" fill="#141B2E"/>
-        <rect x="610" y="246" width="11.80" height="5" rx="2.5" fill="#FBBF24" class="bar-glow" style="animation-delay:-2.4s"/>
+        <rect x="610" y="246" width="11.61" height="5" rx="2.5" fill="#FBBF24" class="bar-glow" style="animation-delay:-2.4s"/>
       </g>
       <g>
         <circle cx="892" cy="232" r="4.2" fill="#38BDF8"/>
         <text x="904" y="236" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#F4F6FB">TypeScript</text>
-        <text x="1134" y="236" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">3.5%</text>
+        <text x="1134" y="236" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#38BDF8">3.4%</text>
         <rect x="886" y="246" width="248" height="5" rx="2.5" fill="#141B2E"/>
-        <rect x="886" y="246" width="8.61" height="5" rx="2.5" fill="#38BDF8" class="bar-glow" style="animation-delay:-3.0s"/>
+        <rect x="886" y="246" width="8.47" height="5" rx="2.5" fill="#38BDF8" class="bar-glow" style="animation-delay:-3.0s"/>
       </g>
   </g>
 
