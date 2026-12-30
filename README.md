@@ -1,6 +1,6 @@
 <!-- HEADER BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:58a6ff,100:bc8cff&height=220&section=header&text=VIBHANSH&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20%7C%20Android%20%26%20Web&descSize=18&descAlignY=65" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=VIBHANSH&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Android%20%26%20Web&descSize=16&descAlignY=58" alt="header" />
 </p>
 
 <!-- TYPING SVG -->
