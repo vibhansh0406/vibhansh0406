@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="284" viewBox="0 0 592 284" fill="none">
+  <defs>
+    <clipPath id="v8Clip"><rect x="0.5" y="0.5" width="591" height="283" rx="4"/></clipPath>
+    <pattern id="v8Grid_minor" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#accade" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <pattern id="v8Grid" width="96" height="96" patternUnits="userSpaceOnUse">
+      <rect width="96" height="96" fill="url(#v8Grid_minor)"/>
+      <circle cx="0" cy="0" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+      <circle cx="96" cy="0" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+      <circle cx="0" cy="96" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+      <circle cx="96" cy="96" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+    </pattern>
+    <radialGradient id="v8Flare" cx="76%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#ff9244" stop-opacity="0.58"/>
+      <stop offset="48%" stop-color="#31414c" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#171f24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cartBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a2d30"/>
+      <stop offset="100%" stop-color="#111315"/>
+    </linearGradient>
+    <linearGradient id="cartLabel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5f2df"/>
+      <stop offset="100%" stop-color="#ddd7bf"/>
+    </linearGradient>
+    <linearGradient id="cartScan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f44610" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffb478" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f44610" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .cart-float {
+      animation: cf 5.8s ease-in-out infinite alternate;
+      transform-origin: 454px 146px;
+    }
+    @keyframes cf {
+      0%   { transform: rotate(-6deg) translateY(0px); }
+      100% { transform: rotate(-4deg) translateY(-7px); }
+    }
+    .c-led {
+      animation: cLed 1.8s ease-in-out infinite;
+    }
+    @keyframes cLed {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.3; }
+    }
+    .v8-scan {
+      animation: vScan 4.5s linear infinite;
+    }
+    @keyframes vScan {
+      0%   { transform: translateY(-30px); }
+      100% { transform: translateY(210px); }
+    }
+  </style>
+
+  <g clip-path="url(#v8Clip)">
+    <rect width="592" height="284" fill="#171f24"/>
+    <rect width="592" height="284" fill="url(#v8Grid)"/>
+    <rect width="592" height="284" fill="url(#v8Flare)"/>
+    <rect x="0" y="0" width="380" height="284" fill="#131b20" fill-opacity="0.45"/>
+
+    <!-- Top-Right Index -->
+    <text x="566" y="30" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" fill="#a5c4d2" fill-opacity="0.6" letter-spacing="1.4">01 / WORK</text>
+    <g stroke="#a5c4d2" stroke-opacity="0.35" stroke-width="1.2"><line x1="336" y1="42" x2="348" y2="42"/><line x1="342" y1="36" x2="342" y2="48"/></g>
+
+    <!-- Left Editorial Copy -->
+    <text x="34" y="68" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="550" fill="#ffb478" letter-spacing="-0.1">Language model</text>
+    <text x="32" y="120" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="52" font-weight="560" fill="#fff6e8" letter-spacing="-2.8">Veda-8B</text>
+    <text x="34" y="156" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" fill="#dad9df" letter-spacing="-0.2">An open-weight language model for</text>
+    <text x="34" y="178" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" fill="#dad9df" letter-spacing="-0.2">logic, reasoning and code.</text>
+
+    <!-- Bottom Underlined CTA (vedalab.pages.dev style) -->
+    <text x="34" y="242" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="560" fill="#ffbc84">Choose a build ↗</text>
+    <line x1="34" y1="248" x2="152" y2="248" stroke="#ffbc84" stroke-width="1.4"/>
+    <text x="174" y="242" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#dad9df" opacity="0.72">GGUF · Q4_K_M</text>
+
+    <!-- 3D GGUF Model Cartridge -->
+    <g class="cart-float">
+      <!-- Side thickness -->
+      <rect x="380" y="56" width="154" height="186" rx="12" fill="#0b0c0d"/>
+      <!-- Main cartridge casing -->
+      <rect x="372" y="48" width="154" height="186" rx="12" fill="url(#cartBody)" stroke="#4c5258" stroke-width="1.2"/>
+      <!-- Grip ribs top -->
+      <g fill="#383c40">
+        <rect x="404" y="58" width="88" height="4" rx="2"/>
+        <rect x="404" y="66" width="88" height="4" rx="2"/>
+      </g>
+      <!-- Status LED -->
+      <circle cx="508" cy="64" r="3.4" fill="#f44610" class="c-led"/>
+      <!-- Iconic Cream Paper Cartridge Label -->
+      <rect x="388" y="84" width="122" height="114" rx="5" fill="url(#cartLabel)"/>
+      <rect x="388" y="84" width="122" height="18" rx="5" fill="#f44610"/>
+      <rect x="388" y="96" width="122" height="6" fill="#f44610"/>
+      <text x="398" y="97" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="9.5" font-weight="700" fill="#fff6e8" letter-spacing="1.2">GGUF</text>
+      <text x="500" y="97" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="8.5" font-weight="600" fill="#ffe7bf">8B</text>
+
+      <g transform="translate(434.3, 115.1) scale(0.92)" shape-rendering="crispEdges">
+      <rect x="2" y="2" width="11" height="4" fill="#d54c16"/>
+      <rect x="0" y="5" width="32" height="21" fill="#d54c16"/>
+      <rect x="4" y="8" width="24" height="6" fill="#ffe7bf"/>
+      <rect x="7" y="10" width="10" height="1.5" fill="#cd5419"/>
+      <rect x="7" y="12.5" width="16" height="1.2" fill="#cd5419"/>
+      <rect x="0" y="12" width="32" height="16" fill="#ff872f"/>
+      <rect x="0" y="12" width="32" height="2.2" fill="#ffd39c"/>
+      <rect x="0" y="26" width="32" height="2" fill="#a83308"/>
+    </g>
+      <text x="449" y="160" text-anchor="middle" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="700" fill="#141412" letter-spacing="-0.6">Veda-8B</text>
+      <line x1="404" y1="170" x2="494" y2="170" stroke="#9e9988" stroke-width="0.9"/>
+      <text x="449" y="185" text-anchor="middle" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="9" font-weight="600" fill="#514f49">Q4_K_M · 4.92 GB</text>
+
+      <!-- Bottom gold contact pins -->
+      <g fill="#d4a759">
+        <rect x="396" y="216" width="6" height="10" rx="1"/>
+        <rect x="406" y="216" width="6" height="10" rx="1"/>
+        <rect x="416" y="216" width="6" height="10" rx="1"/>
+        <rect x="426" y="216" width="6" height="10" rx="1"/>
+        <rect x="436" y="216" width="6" height="10" rx="1"/>
+        <rect x="446" y="216" width="6" height="10" rx="1"/>
+        <rect x="456" y="216" width="6" height="10" rx="1"/>
+        <rect x="466" y="216" width="6" height="10" rx="1"/>
+        <rect x="476" y="216" width="6" height="10" rx="1"/>
+        <rect x="486" y="216" width="6" height="10" rx="1"/>
+      </g>
+
+      <!-- Subtle moving light sweep clipped to cartridge casing -->
+      <clipPath id="cartFaceClip">
+        <rect x="372" y="48" width="154" height="186" rx="12"/>
+      </clipPath>
+      <g clip-path="url(#cartFaceClip)">
+        <rect x="372" y="48" width="154" height="22" fill="url(#cartScan)" class="v8-scan"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="591" height="283" rx="4" fill="none" stroke="#4e4e4b" stroke-width="1"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="162" viewBox="0 0 592 162" fill="none">
+  <defs>
+    <clipPath id="ac_soc"><rect x="0.5" y="0.5" width="591" height="161" rx="4"/></clipPath>
+    <pattern id="ad_soc" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.7" fill="#141412" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+  <style>
+    .ar-spin {
+      animation: arSp 18s linear infinite;
+    }
+    @keyframes arSp { to { transform: rotate(360deg); } }
+    .ar-ping {
+      animation: arPg 2.6s ease-in-out infinite;
+    }
+    @keyframes arPg {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.35; }
+    }
+  </style>
+  <g clip-path="url(#ac_soc)">
+    <rect width="592" height="162" fill="#e0e5f0"/>
+    <rect width="592" height="162" fill="url(#ad_soc)"/>
+    <rect x="0" y="0" width="4" height="162" fill="#354ee4"/>
+
+    
+    <g transform="translate(494, 70)">
+      <path id="mSoc" d="M -30 -14 L 10 -26 L 34 10 L -14 26 Z" fill="none" stroke="#354ee4" stroke-opacity="0.45" stroke-width="1.3"/>
+      <line x1="-30" y1="-14" x2="34" y2="10" stroke="#141412" stroke-opacity="0.16" stroke-width="1"/>
+      <circle cx="-30" cy="-14" r="4.5" fill="#e0e5f0" stroke="#354ee4" stroke-width="1.8" class="ar-ping"/>
+      <circle cx="10" cy="-26" r="4" fill="#e0e5f0" stroke="#141412" stroke-width="1.5"/>
+      <circle cx="34" cy="10" r="5" fill="#f44610" class="ar-ping" style="animation-delay:-1s"/>
+      <circle cx="-14" cy="26" r="4" fill="#e0e5f0" stroke="#354ee4" stroke-width="1.8"/>
+      <circle r="2.8" fill="#141412"><animateMotion dur="4.2s" repeatCount="indefinite"><mpath href="#mSoc"/></animateMotion></circle>
+    </g>
+
+    <text x="30" y="34" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="9.8" font-weight="600" fill="#354ee4" letter-spacing="1.2">WEB APPLICATION</text>
+    <text x="568" y="34" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="9.5" fill="#514f49" letter-spacing="1">ARCHIVE · 01</text>
+
+    <text x="30" y="72" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="560" fill="#141412" letter-spacing="-1.2">Social-</text>
+    <text x="30" y="98" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" fill="#514f49">TypeScript-powered social experience with responsive UI flows.</text>
+
+    <line x1="30" y1="118" x2="568" y2="118" stroke="#141412" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="30" y="140" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10.2" fill="#141412">TypeScript · CSS · JavaScript</text>
+    <text x="568" y="140" text-anchor="end" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" fill="#354ee4">View repo ↗</text>
+  </g>
+  <rect x="0.5" y="0.5" width="591" height="161" rx="4" fill="none" stroke="#c8c7bf" stroke-width="1"/>
+</svg>

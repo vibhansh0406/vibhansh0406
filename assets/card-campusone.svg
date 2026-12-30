@@ -1,122 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="585" height="190" viewBox="0 0 585 190" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="284" viewBox="0 0 592 284" fill="none">
   <defs>
-    <clipPath id="cClip_campus">
-      <rect x="1" y="1" width="583" height="188" rx="16"/>
-    </clipPath>
-    <linearGradient id="cBg_campus" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0C101C"/>
-      <stop offset="100%" stop-color="#070911"/>
-    </linearGradient>
-    <radialGradient id="cGlow_campus" cx="85%" cy="35%" r="55%">
-      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    <clipPath id="c1Clip"><rect x="0.5" y="0.5" width="591" height="283" rx="4"/></clipPath>
+    <pattern id="c1Grid_minor" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#accade" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <pattern id="c1Grid" width="96" height="96" patternUnits="userSpaceOnUse">
+      <rect width="96" height="96" fill="url(#c1Grid_minor)"/>
+      <circle cx="0" cy="0" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+      <circle cx="96" cy="0" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+      <circle cx="0" cy="96" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+      <circle cx="96" cy="96" r="1.4" fill="#a5c4d2" fill-opacity="0.34"/>
+    </pattern>
+    <radialGradient id="c1Flare" cx="78%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#719fff" stop-opacity="0.56"/>
+      <stop offset="50%" stop-color="#31414c" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#171f24" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="cSheen_campus" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <linearGradient id="phoneShell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2e52ea"/>
+      <stop offset="100%" stop-color="#112887"/>
     </linearGradient>
-    <linearGradient id="cTop_campus" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.9"/>
-      <stop offset="55%" stop-color="#22D3EE" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    <linearGradient id="phoneScreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9faff"/>
+      <stop offset="58%" stop-color="#e3ebff"/>
+      <stop offset="100%" stop-color="#adbefb"/>
+    </linearGradient>
+    <linearGradient id="pillBtn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1737b5"/>
+      <stop offset="100%" stop-color="#112887"/>
     </linearGradient>
   </defs>
 
   <style>
-    .c-sheen {
-      animation: cSheenMove 8.5s ease-in-out infinite;
-      animation-delay: 0s;
+    .ph-float {
+      animation: phF 6.4s ease-in-out infinite alternate;
+      transform-origin: 458px 146px;
     }
-    @keyframes cSheenMove {
-      0%   { transform: translateX(-180px) skewX(-20deg); opacity: 0; }
-      14%  { opacity: 1; }
-      38%  { transform: translateX(720px) skewX(-20deg); opacity: 1; }
-      42%  { opacity: 0; }
-      100% { transform: translateX(720px) skewX(-20deg); opacity: 0; }
+    @keyframes phF {
+      0%   { transform: rotate(7deg) translateY(0px); }
+      100% { transform: rotate(5deg) translateY(-8px); }
     }
-    .c-pulse {
-      animation: cDot 2.2s ease-in-out infinite;
+    .att-bar {
+      animation: attP 3.2s ease-in-out infinite alternate;
     }
-    @keyframes cDot {
-      0%, 100% { opacity: 1; }
-      50%      { opacity: 0.35; }
-    }
-    .spin-slow {
-      animation: spSlow 16s linear infinite;
-    }
-    @keyframes spSlow {
-      to { transform: rotate(360deg); }
-    }
-    .spin-rev {
-      animation: spRev 22s linear infinite;
-    }
-    @keyframes spRev {
-      to { transform: rotate(-360deg); }
-    }
-    .radar-ring {
-      animation: rExpand 3.2s ease-out infinite;
-    }
-    @keyframes rExpand {
-      0%   { transform: scale(0.45); opacity: 0.85; }
-      100% { transform: scale(1.65); opacity: 0; }
-    }
-    .eq-b {
-      animation: eqB 0.85s ease-in-out infinite alternate;
-    }
-    @keyframes eqB {
-      0%   { transform: scaleY(0.22); }
-      100% { transform: scaleY(1); }
-    }
-    .node-ping {
-      animation: nPing 2.8s ease-in-out infinite;
-    }
-    @keyframes nPing {
-      0%, 100% { opacity: 0.45; }
-      50%      { opacity: 1; }
+    @keyframes attP {
+      0%   { width: 66px; }
+      100% { width: 82px; }
     }
   </style>
 
-  <g clip-path="url(#cClip_campus)">
-    <rect width="585" height="190" fill="url(#cBg_campus)"/>
-    <rect width="585" height="190" fill="url(#cGlow_campus)"/>
-    <rect x="0" y="0" width="585" height="2.4" fill="url(#cTop_campus)"/>
+  <g clip-path="url(#c1Clip)">
+    <rect width="592" height="284" fill="#171f24"/>
+    <rect width="592" height="284" fill="url(#c1Grid)"/>
+    <rect width="592" height="284" fill="url(#c1Flare)"/>
+    <rect x="0" y="0" width="380" height="284" fill="#131b20" fill-opacity="0.45"/>
 
-    <!-- Custom Animated Motif on Right -->
-    
-    <g transform="translate(495, 86)">
-      <circle cx="0" cy="0" r="32" fill="none" stroke="#A78BFA" stroke-opacity="0.22" stroke-width="1.2"/>
-      <circle cx="0" cy="0" r="52" fill="none" stroke="#22D3EE" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 5"/>
-      <circle cx="0" cy="0" r="34" fill="none" stroke="#A78BFA" stroke-width="1.6" class="radar-ring"/>
-      <circle cx="0" cy="0" r="34" fill="none" stroke="#22D3EE" stroke-width="1.4" class="radar-ring" style="animation-delay:-1.6s"/>
-      <g class="spin-slow">
-        <line x1="0" y1="0" x2="48" y2="0" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
-        <circle cx="48" cy="0" r="3.2" fill="#22D3EE"/>
-      </g>
-      <circle cx="0" cy="0" r="14" fill="#13192D" stroke="#A78BFA" stroke-width="1.8"/>
-      <text x="0" y="4.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="11" font-weight="800" fill="#F4F6FB">C1</text>
+    <!-- Top-Right Index -->
+    <text x="566" y="30" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10" fill="#a5c4d2" fill-opacity="0.6" letter-spacing="1.4">02 / WORK</text>
+    <g stroke="#a5c4d2" stroke-opacity="0.35" stroke-width="1.2"><line x1="342" y1="42" x2="354" y2="42"/><line x1="348" y1="36" x2="348" y2="48"/></g>
+
+    <!-- Left Editorial Copy -->
+    <text x="34" y="68" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="550" fill="#a3ccff" letter-spacing="-0.1">Android app</text>
+    <text x="32" y="120" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="560" fill="#fff6e8" letter-spacing="-2.4">CampusOne</text>
+    <text x="34" y="156" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" fill="#dad9df" letter-spacing="-0.2">Timetables, attendance and notices</text>
+    <text x="34" y="178" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" fill="#dad9df" letter-spacing="-0.2">for HNB Garhwal University students.</text>
+
+    <!-- Bottom Underlined CTA -->
+    <text x="34" y="242" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="560" fill="#b1d7ff">View project ↗</text>
+    <line x1="34" y1="248" x2="128" y2="248" stroke="#b1d7ff" stroke-width="1.4"/>
+    <text x="150" y="242" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#dad9df" opacity="0.72">Kotlin · EN + HI · ★ 1</text>
+
+    <!-- Tilted 3D Cobalt Android Smartphone -->
+    <g class="ph-float">
+      <!-- Extrusion edge -->
+      <rect x="406" y="42" width="114" height="214" rx="22" fill="#09164d"/>
+      <!-- Cobalt anodized body -->
+      <rect x="398" y="36" width="114" height="214" rx="22" fill="url(#phoneShell)" stroke="#7ea0ff" stroke-opacity="0.55" stroke-width="1.1"/>
+      <!-- Screen glass -->
+      <rect x="405" y="44" width="100" height="198" rx="17" fill="url(#phoneScreen)"/>
+      <!-- Punch-hole camera -->
+      <circle cx="455" cy="54" r="3" fill="#141412"/>
+      <!-- Tiny status bar -->
+      <text x="415" y="57" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="7.5" font-weight="700" fill="#141412">9:41</text>
+      <rect x="484" y="52" width="10" height="5" rx="1" fill="#1737b5"/>
+
+      <!-- App UI inside Phone -->
+      <g transform="translate(455.0, 92.0) rotate(-7) translate(-15.2, -13.3) scale(0.95)" shape-rendering="crispEdges">
+      <rect x="0" y="3" width="32" height="25" rx="2" fill="#1737b5"/>
+      <rect x="0" y="3" width="32" height="6" fill="#5e7cff"/>
+      <rect x="7" y="0" width="4" height="5" fill="#b1d7ff"/>
+      <rect x="21" y="0" width="4" height="5" fill="#b1d7ff"/>
+      <rect x="5.0" y="11.0" width="4" height="3.6" fill="#e8efff"/><rect x="10.8" y="11.0" width="4" height="3.6" fill="#e8efff"/><rect x="16.6" y="11.0" width="4" height="3.6" fill="#e8efff"/><rect x="22.4" y="11.0" width="4" height="3.6" fill="#e8efff"/><rect x="5.0" y="16.2" width="4" height="3.6" fill="#e8efff"/><rect x="10.8" y="16.2" width="4" height="3.6" fill="#e8efff"/><rect x="16.6" y="16.2" width="4" height="3.6" fill="#f44610"/><rect x="22.4" y="16.2" width="4" height="3.6" fill="#e8efff"/><rect x="5.0" y="21.4" width="4" height="3.6" fill="#e8efff"/><rect x="10.8" y="21.4" width="4" height="3.6" fill="#e8efff"/><rect x="16.6" y="21.4" width="4" height="3.6" fill="#e8efff"/><rect x="22.4" y="21.4" width="4" height="3.6" fill="#e8efff"/>
     </g>
+      <text x="455" y="128" text-anchor="middle" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#141412" letter-spacing="-0.4">CampusOne</text>
+      <text x="455" y="143" text-anchor="middle" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="8.8" fill="#445280">Attendance planner</text>
 
-    <!-- Badge -->
-    <g font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10">
-      <circle cx="30" cy="30" r="3.2" fill="#A78BFA" class="c-pulse"/>
-      <text x="41" y="33.5" fill="#A78BFA" font-weight="700" letter-spacing="1.2">FLAGSHIP · VEDA LAB</text>
-      <text x="41" y="54" fill="#4D5875" font-size="10.2">vibhansh0406 / HNBGU_app</text>
+      <!-- Mini Attendance Gauge Bar Card -->
+      <rect x="415" y="155" width="80" height="29" rx="7" fill="#ffffff" fill-opacity="0.88" stroke="#c3d2fc" stroke-width="0.8"/>
+      <text x="423" y="166" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="7" font-weight="700" fill="#1737b5">SAFE ZONE</text>
+      <text x="488" y="166" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="7" font-weight="700" fill="#f44610">82%</text>
+      <rect x="423" y="172" width="64" height="5" rx="2.5" fill="#d9e2ff"/>
+      <rect x="423" y="172" width="52" height="5" rx="2.5" fill="#354ee4" class="att-bar"/>
+
+      <!-- Pill Button -->
+      <rect x="421" y="198" width="68" height="23" rx="11.5" fill="url(#pillBtn)"/>
+      <text x="455" y="213" text-anchor="middle" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="9" font-weight="600" fill="#f9faff">Try planner</text>
+
+      <!-- Home Gesture Bar -->
+      <rect x="441" y="233" width="28" height="2.6" rx="1.3" fill="#1737b5" fill-opacity="0.4"/>
     </g>
-
-    <!-- Title & Description -->
-    <text x="26" y="88" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#F4F6FB" letter-spacing="-0.3">CampusOne</text>
-    <text x="26" y="114" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" fill="#8A96B2">Offline-first Android companion for HNBGU students —</text>
-    <text x="26" y="132" font-family="'Inter', 'SF Pro Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" fill="#8A96B2">attendance, timetable, PYQs, notices &amp; Lost + Found.</text>
-
-    <!-- Footer Bar -->
-    <line x1="26" y1="150" x2="559" y2="150" stroke="#1C243B" stroke-width="1"/>
-    <text x="26" y="172" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.8" fill="#F4F6FB" font-weight="600">Kotlin · PLpgSQL · EN + HI</text>
-    <text x="559" y="172" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace" font-size="10.8" fill="#A78BFA">★ 1 · View repo ↗</text>
-
-    <!-- Staggered Diagonal Glass Sheen -->
-    <rect x="0" y="0" width="130" height="190" fill="url(#cSheen_campus)" class="c-sheen"/>
   </g>
 
-  <rect x="1" y="1" width="583" height="188" rx="16" fill="none" stroke="#1C243B" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="591" height="283" rx="4" fill="none" stroke="#4e4e4b" stroke-width="1"/>
 </svg>
