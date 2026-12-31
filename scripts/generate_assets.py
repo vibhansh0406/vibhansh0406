@@ -1501,7 +1501,7 @@ def build_heatmap(m: dict[str, Any]) -> str:
 # 8. INK BLACK FOOTER — EXACT vedalab.pages.dev SIGNATURE (#141412) · 1200 x 154
 # ---------------------------------------------------------------------------
 def build_footer(m: dict[str, Any]) -> str:
-    W, H = 1200, 154
+    W, H = 1200, 180
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="none">
   <defs>
     <clipPath id="ftClip"><rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="4"/></clipPath>
@@ -1531,8 +1531,8 @@ def build_footer(m: dict[str, Any]) -> str:
     <rect x="0" y="0" width="180" height="2.4" fill="url(#sigRun)" class="sig-line"/>
 
     <!-- Left Contact Column -->
-    <text x="56" y="42" font-family="{FONT_SANS}" font-size="12.5" font-weight="500" fill="{FOOTER_MUTED}">Contact</text>
-    <text x="56" y="76" font-family="{FONT_SANS}" font-size="28" font-weight="520" fill="{PAPER}" letter-spacing="-0.8">vvibhansh@gmail.com</text>
+    <text x="56" y="46" font-family="{FONT_SANS}" font-size="12.5" font-weight="500" fill="{FOOTER_MUTED}">Contact</text>
+    <text x="56" y="82" font-family="{FONT_SANS}" font-size="28" font-weight="520" fill="{PAPER}" letter-spacing="-0.8">vvibhansh@gmail.com</text>
 
     <!-- Right Directory Column (matching vedalab.pages.dev 1px dark rules) -->
     <g font-family="{FONT_SANS}" font-size="12.5">
@@ -1545,14 +1545,18 @@ def build_footer(m: dict[str, Any]) -> str:
       <text x="1144" y="69" text-anchor="end" fill="{FOOTER_MUTED}">vibhansh ↗</text>
 
       <line x1="760" y1="78" x2="1144" y2="78" stroke="{RULE_DARK}" stroke-width="1"/>
-      <text x="760" y="97" fill="{PAPER}" font-weight="520">Instagram</text>
-      <text x="1144" y="97" text-anchor="end" fill="{FOOTER_MUTED}">@vibhansh.x ↗</text>
+      <text x="760" y="97" fill="{PAPER}" font-weight="520">X</text>
+      <text x="1144" y="97" text-anchor="end" fill="{FOOTER_MUTED}">@vibhansh_x ↗</text>
+
+      <line x1="760" y1="106" x2="1144" y2="106" stroke="{RULE_DARK}" stroke-width="1"/>
+      <text x="760" y="125" fill="{PAPER}" font-weight="520">Instagram</text>
+      <text x="1144" y="125" text-anchor="end" fill="{FOOTER_MUTED}">@vibhansh.x ↗</text>
     </g>
 
     <!-- Bottom Rule & Legal Sign-Off -->
-    <line x1="56" y1="112" x2="{W - 56}" y2="112" stroke="{RULE_DARK}" stroke-width="1"/>
-    <text x="56" y="135" font-family="{FONT_SANS}" font-size="12.5" font-weight="520" fill="{PAPER}">© Veda Lab · {m["year"]}</text>
-    <text x="{W - 56}" y="135" text-anchor="end" font-family="{FONT_MONO}" font-size="10.2" fill="{FOOTER_MUTED}">BUILT BY VIBHANSH BAMNIA  ·  AJMER → SRINAGAR GARHWAL</text>
+    <line x1="56" y1="140" x2="{W - 56}" y2="140" stroke="{RULE_DARK}" stroke-width="1"/>
+    <text x="56" y="162" font-family="{FONT_SANS}" font-size="12.5" font-weight="520" fill="{PAPER}">© Veda Lab · {m["year"]}</text>
+    <text x="{W - 56}" y="162" text-anchor="end" font-family="{FONT_MONO}" font-size="10.2" fill="{FOOTER_MUTED}">BUILT BY VIBHANSH BAMNIA  ·  AJMER → SRINAGAR GARHWAL</text>
   </g>
 </svg>
 '''

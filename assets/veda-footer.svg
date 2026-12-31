@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="154" viewBox="0 0 1200 154" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none">
   <defs>
-    <clipPath id="ftClip"><rect x="0.5" y="0.5" width="1199" height="153" rx="4"/></clipPath>
+    <clipPath id="ftClip"><rect x="0.5" y="0.5" width="1199" height="179" rx="4"/></clipPath>
     <linearGradient id="sigRun" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#f44610" stop-opacity="0"/>
       <stop offset="50%" stop-color="#f44610" stop-opacity="0.95"/>
@@ -20,15 +20,15 @@
   </style>
 
   <g clip-path="url(#ftClip)">
-    <rect width="1200" height="154" fill="#141412"/>
+    <rect width="1200" height="180" fill="#141412"/>
 
     <!-- Top Animated Orange Signal Hairline -->
     <line x1="0" y1="1" x2="1200" y2="1" stroke="#4e4e4b" stroke-width="1"/>
     <rect x="0" y="0" width="180" height="2.4" fill="url(#sigRun)" class="sig-line"/>
 
     <!-- Left Contact Column -->
-    <text x="56" y="42" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500" fill="#c5c3bd">Contact</text>
-    <text x="56" y="76" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="520" fill="#f7f6f1" letter-spacing="-0.8">vvibhansh@gmail.com</text>
+    <text x="56" y="46" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500" fill="#c5c3bd">Contact</text>
+    <text x="56" y="82" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="28" font-weight="520" fill="#f7f6f1" letter-spacing="-0.8">vvibhansh@gmail.com</text>
 
     <!-- Right Directory Column (matching vedalab.pages.dev 1px dark rules) -->
     <g font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">
@@ -41,13 +41,17 @@
       <text x="1144" y="69" text-anchor="end" fill="#c5c3bd">vibhansh ↗</text>
 
       <line x1="760" y1="78" x2="1144" y2="78" stroke="#4e4e4b" stroke-width="1"/>
-      <text x="760" y="97" fill="#f7f6f1" font-weight="520">Instagram</text>
-      <text x="1144" y="97" text-anchor="end" fill="#c5c3bd">@vibhansh.x ↗</text>
+      <text x="760" y="97" fill="#f7f6f1" font-weight="520">X</text>
+      <text x="1144" y="97" text-anchor="end" fill="#c5c3bd">@vibhansh_x ↗</text>
+
+      <line x1="760" y1="106" x2="1144" y2="106" stroke="#4e4e4b" stroke-width="1"/>
+      <text x="760" y="125" fill="#f7f6f1" font-weight="520">Instagram</text>
+      <text x="1144" y="125" text-anchor="end" fill="#c5c3bd">@vibhansh.x ↗</text>
     </g>
 
     <!-- Bottom Rule & Legal Sign-Off -->
-    <line x1="56" y1="112" x2="1144" y2="112" stroke="#4e4e4b" stroke-width="1"/>
-    <text x="56" y="135" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="520" fill="#f7f6f1">© Veda Lab · 2026</text>
-    <text x="1144" y="135" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10.2" fill="#c5c3bd">BUILT BY VIBHANSH BAMNIA  ·  AJMER → SRINAGAR GARHWAL</text>
+    <line x1="56" y1="140" x2="1144" y2="140" stroke="#4e4e4b" stroke-width="1"/>
+    <text x="56" y="162" font-family="'Geist', 'Inter', 'Helvetica Neue', Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="520" fill="#f7f6f1">© Veda Lab · 2027</text>
+    <text x="1144" y="162" text-anchor="end" font-family="'Geist Mono', 'JetBrains Mono', 'SF Mono', ui-monospace, 'Cascadia Code', monospace" font-size="10.2" fill="#c5c3bd">BUILT BY VIBHANSH BAMNIA  ·  AJMER → SRINAGAR GARHWAL</text>
   </g>
 </svg>

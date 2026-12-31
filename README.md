@@ -20,6 +20,9 @@
   <a href="https://huggingface.co/vibhansh">
     <img src="https://img.shields.io/badge/HUGGING_FACE-171F24?style=for-the-badge&logo=huggingface&logoColor=FFB478" alt="Hugging Face" />
   </a>
+  <a href="https://x.com/vibhansh_x">
+    <img src="https://img.shields.io/badge/X-141412?style=for-the-badge&logo=x&logoColor=F7F6F1" alt="X (@vibhansh_x)" />
+  </a>
   <a href="https://instagram.com/vibhansh.x">
     <img src="https://img.shields.io/badge/INSTAGRAM-141412?style=for-the-badge&logo=instagram&logoColor=F7F6F1" alt="Instagram" />
   </a>
