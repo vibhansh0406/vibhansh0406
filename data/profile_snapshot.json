@@ -2,18 +2,18 @@
   "data": {
     "user": {
       "login": "vibhansh0406",
-      "name": null,
+      "name": "Vibhansh Bamnia",
       "createdAt": "2026-01-19T18:21:44Z",
       "followers": {
         "totalCount": 0
       },
       "contributionsCollection": {
-        "totalCommitContributions": 1770,
+        "totalCommitContributions": 1698,
         "totalPullRequestContributions": 180,
         "totalIssueContributions": 9,
         "restrictedContributionsCount": 64,
         "contributionCalendar": {
-          "totalContributions": 2035,
+          "totalContributions": 1959,
           "weeks": [
             {
               "contributionDays": [
@@ -272,7 +272,7 @@
                   "weekday": 3
                 },
                 {
-                  "contributionCount": 18,
+                  "contributionCount": 2,
                   "date": "2026-02-12",
                   "weekday": 4
                 },
@@ -769,7 +769,7 @@
                   "weekday": 1
                 },
                 {
-                  "contributionCount": 3,
+                  "contributionCount": 0,
                   "date": "2026-05-12",
                   "weekday": 2
                 },
@@ -808,12 +808,12 @@
                   "weekday": 1
                 },
                 {
-                  "contributionCount": 6,
+                  "contributionCount": 0,
                   "date": "2026-05-19",
                   "weekday": 2
                 },
                 {
-                  "contributionCount": 5,
+                  "contributionCount": 0,
                   "date": "2026-05-20",
                   "weekday": 3
                 },
@@ -1159,7 +1159,7 @@
                   "weekday": 1
                 },
                 {
-                  "contributionCount": 5,
+                  "contributionCount": 0,
                   "date": "2026-07-21",
                   "weekday": 2
                 },
@@ -1198,17 +1198,17 @@
                   "weekday": 1
                 },
                 {
-                  "contributionCount": 11,
+                  "contributionCount": 6,
                   "date": "2026-07-28",
                   "weekday": 2
                 },
                 {
-                  "contributionCount": 15,
+                  "contributionCount": 0,
                   "date": "2026-07-29",
                   "weekday": 3
                 },
                 {
-                  "contributionCount": 2,
+                  "contributionCount": 0,
                   "date": "2026-07-30",
                   "weekday": 4
                 },
@@ -1242,12 +1242,12 @@
                   "weekday": 2
                 },
                 {
-                  "contributionCount": 2,
+                  "contributionCount": 0,
                   "date": "2026-08-05",
                   "weekday": 3
                 },
                 {
-                  "contributionCount": 13,
+                  "contributionCount": 0,
                   "date": "2026-08-06",
                   "weekday": 4
                 },
@@ -1530,7 +1530,7 @@
                   "weekday": 5
                 },
                 {
-                  "contributionCount": 3,
+                  "contributionCount": 0,
                   "date": "2026-09-26",
                   "weekday": 6
                 }
@@ -1539,7 +1539,7 @@
             {
               "contributionDays": [
                 {
-                  "contributionCount": 47,
+                  "contributionCount": 0,
                   "date": "2026-09-27",
                   "weekday": 0
                 },
@@ -1559,7 +1559,7 @@
                   "weekday": 3
                 },
                 {
-                  "contributionCount": 2,
+                  "contributionCount": 0,
                   "date": "2026-10-01",
                   "weekday": 4
                 },
@@ -1978,7 +1978,7 @@
                   "weekday": 1
                 },
                 {
-                  "contributionCount": 530,
+                  "contributionCount": 529,
                   "date": "2026-12-15",
                   "weekday": 2
                 },
@@ -2066,9 +2066,14 @@
                   "weekday": 3
                 },
                 {
-                  "contributionCount": 14,
+                  "contributionCount": 29,
                   "date": "2026-12-31",
                   "weekday": 4
+                },
+                {
+                  "contributionCount": 34,
+                  "date": "2027-01-01",
+                  "weekday": 5
                 }
               ]
             }
@@ -2076,84 +2081,8 @@
         }
       },
       "repositories": {
-        "totalCount": 9,
+        "totalCount": 5,
         "nodes": [
-          {
-            "name": "Social-link-ig-",
-            "stargazerCount": 0,
-            "forkCount": 0,
-            "description": null,
-            "pushedAt": "2026-10-27T18:24:40Z",
-            "primaryLanguage": {
-              "name": "HTML",
-              "color": "#e34c26"
-            },
-            "languages": {
-              "edges": [
-                {
-                  "size": 41812,
-                  "node": {
-                    "name": "HTML",
-                    "color": "#e34c26"
-                  }
-                },
-                {
-                  "size": 2129,
-                  "node": {
-                    "name": "TypeScript",
-                    "color": "#3178c6"
-                  }
-                },
-                {
-                  "size": 565,
-                  "node": {
-                    "name": "JavaScript",
-                    "color": "#f1e05a"
-                  }
-                },
-                {
-                  "size": 59,
-                  "node": {
-                    "name": "CSS",
-                    "color": "#663399"
-                  }
-                }
-              ]
-            }
-          },
-          {
-            "name": "Portfolio",
-            "stargazerCount": 0,
-            "forkCount": 0,
-            "description": null,
-            "pushedAt": "2026-02-12T11:16:09Z",
-            "primaryLanguage": null,
-            "languages": {
-              "edges": []
-            }
-          },
-          {
-            "name": "portfol",
-            "stargazerCount": 0,
-            "forkCount": 0,
-            "description": null,
-            "pushedAt": "2026-05-20T06:52:38Z",
-            "primaryLanguage": {
-              "name": "HTML",
-              "color": "#e34c26"
-            },
-            "languages": {
-              "edges": [
-                {
-                  "size": 20197,
-                  "node": {
-                    "name": "HTML",
-                    "color": "#e34c26"
-                  }
-                }
-              ]
-            }
-          },
           {
             "name": "Baghbaan",
             "stargazerCount": 0,
@@ -2191,47 +2120,11 @@
             }
           },
           {
-            "name": "Social-",
-            "stargazerCount": 0,
-            "forkCount": 0,
-            "description": null,
-            "pushedAt": "2026-10-01T09:15:07Z",
-            "primaryLanguage": {
-              "name": "TypeScript",
-              "color": "#3178c6"
-            },
-            "languages": {
-              "edges": [
-                {
-                  "size": 77680,
-                  "node": {
-                    "name": "TypeScript",
-                    "color": "#3178c6"
-                  }
-                },
-                {
-                  "size": 3984,
-                  "node": {
-                    "name": "CSS",
-                    "color": "#663399"
-                  }
-                },
-                {
-                  "size": 545,
-                  "node": {
-                    "name": "JavaScript",
-                    "color": "#f1e05a"
-                  }
-                }
-              ]
-            }
-          },
-          {
             "name": "HNBGU_app",
             "stargazerCount": 1,
             "forkCount": 0,
             "description": "CampusOne \u2014 free, offline-first Android campus companion for HNBGU students: attendance tracker, timetable, notices, notes & PYQ, exams, events & clubs, Lost & Found and directory. English + Hindi. Independent student project by VEDA LAB.",
-            "pushedAt": "2026-12-31T06:09:51Z",
+            "pushedAt": "2027-01-01T07:17:14Z",
             "primaryLanguage": {
               "name": "Kotlin",
               "color": "#A97BFF"
@@ -2239,7 +2132,7 @@
             "languages": {
               "edges": [
                 {
-                  "size": 2356909,
+                  "size": 2366172,
                   "node": {
                     "name": "Kotlin",
                     "color": "#A97BFF"
@@ -2309,22 +2202,11 @@
             }
           },
           {
-            "name": "Hibiscus",
-            "stargazerCount": 0,
-            "forkCount": 0,
-            "description": "For special people ",
-            "pushedAt": "2026-12-15T13:52:27Z",
-            "primaryLanguage": null,
-            "languages": {
-              "edges": []
-            }
-          },
-          {
             "name": "vibhansh0406",
             "stargazerCount": 0,
             "forkCount": 0,
             "description": null,
-            "pushedAt": "2026-12-31T03:58:27Z",
+            "pushedAt": "2027-01-01T07:09:15Z",
             "primaryLanguage": {
               "name": "Python",
               "color": "#3572A5"
@@ -2336,6 +2218,42 @@
                   "node": {
                     "name": "Python",
                     "color": "#3572A5"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "vedalab-site",
+            "stargazerCount": 0,
+            "forkCount": 0,
+            "description": "Official website for Veda AI Labs (vedalab.pages.dev) \u2014 interactive 3D WebGL workbench, Veda-8B & CampusOne showcase",
+            "pushedAt": "2027-01-01T07:24:44Z",
+            "primaryLanguage": {
+              "name": "CSS",
+              "color": "#663399"
+            },
+            "languages": {
+              "edges": [
+                {
+                  "size": 64559,
+                  "node": {
+                    "name": "CSS",
+                    "color": "#663399"
+                  }
+                },
+                {
+                  "size": 53372,
+                  "node": {
+                    "name": "JavaScript",
+                    "color": "#f1e05a"
+                  }
+                },
+                {
+                  "size": 35739,
+                  "node": {
+                    "name": "HTML",
+                    "color": "#e34c26"
                   }
                 }
               ]
