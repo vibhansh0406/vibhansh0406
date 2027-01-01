@@ -35,7 +35,7 @@ Hemvati Nandan Bahuguna Garhwal University (HNBGU) · 2026–Present
 - Zoology, ecology and environmental systems
 - Geospatial analysis, scientific computing and the application of AI to research
 
-These are areas of study and exploration, not claims of completed research or professional qualifications.
+My current interests give me a direction for future coursework, fieldwork and independent research.
 
 ---
 
@@ -50,6 +50,11 @@ These are areas of study and exploration, not claims of completed research or pr
 VEDA Lab is my independent platform for exploring AI-assisted research, software development and practical problems. My role includes project direction, product decisions, system design, testing and iterative improvement, with AI assistance for implementation.
 
 ### Selected work
+
+<p align="center">
+  <a href="https://github.com/vibhansh0406/HNBGU_app"><img src="./assets/personal-campusone-card.svg" width="49%" alt="CampusOne — student Android product" /></a>
+  <a href="https://huggingface.co/vibhansh/Veda-8B-v1-Cognitive"><img src="./assets/personal-veda8b-card.svg" width="49%" alt="Veda 8B — AI-assisted language model experimentation" /></a>
+</p>
 
 | Project | Focus and contribution | Explore |
 | :--- | :--- | :--- |
