@@ -14,9 +14,9 @@ I study life sciences, with a growing interest in Earth systems, hydrogeology an
 **Hemvati Nandan Bahuguna Garhwal University**  
 Bachelor of Science in Life Sciences · 2026–present
 
-<img src="./assets/fieldnote-index.svg" width="100%" alt="Academic index: Zoology (Major), Geology (Minor), Microbiology (Multidisciplinary course)" />
-
-Zoology (Major) · Geology (Minor) · Microbiology (Multidisciplinary course)
+| Major | Minor | Multidisciplinary course (MDC) |
+| :--- | :--- | :--- |
+| Zoology | Geology | Microbiology |
 
 **Research interests:** groundwater and hydrogeology, ecology, geospatial analysis and applied AI.
 
@@ -52,4 +52,8 @@ CampusOne is an independent student project, not an official or endorsed product
 
 I define problems, plan systems, test results and use AI tools to support implementation. I am building my own scientific and technical foundations through coursework and practical projects.
 
-[View GitHub contribution activity](https://github.com/vibhansh0406#js-contribution-activity-description)
+### Work log
+
+<a href="https://github.com/vibhansh0406#js-contribution-activity-description"><img src="./assets/december-2026-worklog.svg" width="100%" alt="December 2026: 1,440 GitHub contributions over 24 active days, snapshot recorded January 1, 2027" /></a>
+
+<sub>Historical activity, from GitHub’s contribution calendar. [View current contributions](https://github.com/vibhansh0406#js-contribution-activity-description).</sub>
