@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="156" viewBox="0 0 1200 156" role="img" aria-labelledby="title desc"><title id="title">Field of study — Zoology, Geology, Microbiology</title><desc id="desc">A quiet animated index of the three academic subjects. A single amber tracing point moves along the perimeter.</desc>
+<defs>
+<style>text{font-family:Arial,Helvetica,sans-serif}.base{fill:#151817;stroke:#3e4740}.label{fill:#abb4a7}.heading{fill:#f1f0e9}.rule{stroke:#3a443d}.accent{fill:#b99970}.track{stroke:#768471;stroke-opacity:.38}.beacon{fill:#cfac7e}@media(prefers-color-scheme:light){.base{fill:#f7f6f2;stroke:#c9ccc2}.label{fill:#666e62}.heading{fill:#20251f}.rule{stroke:#d6d8cf}.accent{fill:#85663c}.track{stroke:#9ba28d}.beacon{fill:#86653c}}@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+</defs>
+<rect class="base" x="1" y="1" width="1198" height="154" rx="5" stroke-width="1"/>
+<path class="track" fill="none" d="M14 14H1186V142H14Z" stroke-width=".9"/>
+<path class="rule" d="M45 48H1155M405 68V121M796 68V121"/>
+<text class="label" x="45" y="35" font-size="11" letter-spacing="2.5">ACADEMIC INDEX</text>
+<text class="label" x="1155" y="35" font-size="11" text-anchor="end" letter-spacing="2.2">HNBGU / LIFE SCIENCES</text>
+<text class="accent" x="45" y="77" font-size="10" letter-spacing="1.8">01 · MAJOR</text><text class="heading" x="45" y="109" font-family="Georgia,serif" font-size="25">Zoology</text>
+<text class="accent" x="442" y="77" font-size="10" letter-spacing="1.8">02 · MINOR</text><text class="heading" x="442" y="109" font-family="Georgia,serif" font-size="25">Geology</text>
+<text class="accent" x="833" y="77" font-size="10" letter-spacing="1.8">03 · MULTIDISCIPLINARY</text><text class="heading" x="833" y="109" font-family="Georgia,serif" font-size="25">Microbiology</text>
+<circle class="accent" cx="14" cy="14" r="2.1"/>
+<circle class="beacon motion" r="3.2"><animateMotion dur="20s" repeatCount="indefinite" path="M14 14H1186V142H14V14"/></circle>
+</svg>
