@@ -6,6 +6,9 @@
   </a>
 </p>
 
+<h2 align="center">Vibhansh Bamnia</h2>
+<p align="center"><b>B.Sc. Life Sciences student at HNBGU</b> · Zoology (Major) · Geology (Minor) · Microbiology (MDC)<br />Co-founder of VEDA Lab · Creator of CampusOne · Exploring AI-assisted projects and scientific research.</p>
+
 <!-- NAVIGATION STRIP (VEDA LAB PALETTE) -->
 <p align="center">
   <a href="https://vedalab.pages.dev/">
@@ -19,6 +22,9 @@
   </a>
   <a href="https://huggingface.co/vibhansh">
     <img src="https://img.shields.io/badge/HUGGING_FACE-171F24?style=for-the-badge&logo=huggingface&logoColor=FFB478" alt="Hugging Face" />
+  </a>
+  <a href="https://www.linkedin.com/in/vibhansh-x/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Vibhansh Bamnia on LinkedIn" />
   </a>
   <a href="https://instagram.com/vibhansh.x">
     <img src="https://img.shields.io/badge/INSTAGRAM-141412?style=for-the-badge&logo=instagram&logoColor=F7F6F1" alt="Instagram" />
@@ -63,11 +69,8 @@
 
 <br />
 
-<!-- ARCHIVE PRINTS — STONE & SLATE -->
+<!-- ADDITIONAL PROJECT -->
 <p align="center">
-  <a href="https://github.com/vibhansh0406/Social-">
-    <img src="./assets/archive-social.svg" alt="Social- — TypeScript web app" width="49.2%" />
-  </a>
   <a href="https://github.com/vibhansh0406/Baghbaan">
     <img src="./assets/archive-baghbaan.svg" alt="Baghbaan — JavaScript creative build" width="49.2%" />
   </a>
