@@ -14,9 +14,9 @@ I study life sciences, with a growing interest in Earth systems, hydrogeology an
 **Hemvati Nandan Bahuguna Garhwal University**  
 Bachelor of Science in Life Sciences · 2026–present
 
-| Major | Minor | Multidisciplinary course |
-| :--- | :--- | :--- |
-| Zoology | Geology | Microbiology |
+<img src="./assets/fieldnote-index.svg" width="100%" alt="Academic index: Zoology (Major), Geology (Minor), Microbiology (Multidisciplinary course)" />
+
+Zoology (Major) · Geology (Minor) · Microbiology (Multidisciplinary course)
 
 **Research interests:** groundwater and hydrogeology, ecology, geospatial analysis and applied AI.
 
