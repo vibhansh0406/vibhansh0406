@@ -30,13 +30,13 @@ An independent initiative for AI-assisted experimentation and practical software
 
 ### <a href="https://campusonehnbgu.pages.dev/"><img src="https://raw.githubusercontent.com/vibhansh0406/HNBGU_app/main/website/campusone-mark.svg" width="38" align="right" alt="CampusOne brand mark"></a> CampusOne
 
-An Android campus companion for attendance, timetables, university notices and study resources. Core screens use an offline-first local cache with background synchronization.
+A VEDA Lab project: an Android campus companion for attendance, timetables, university notices and study resources. Core screens use an offline-first local cache with background synchronization.
 
 **My role:** product direction, feature decisions, system design and testing, with AI-assisted implementation.
 
 [Source code](https://github.com/vibhansh0406/HNBGU_app) · [Latest release](https://github.com/vibhansh0406/HNBGU_app/releases/latest) · [Documentation & architecture](https://github.com/vibhansh0406/HNBGU_app#architecture) · [Website](https://campusonehnbgu.pages.dev/)
 
-<sub>Independent student project; not an official or endorsed university application.</sub>
+<sub>An independent VEDA Lab project; not an official or endorsed university application.</sub>
 
 ### Veda 8B v1 Cognitive
 
