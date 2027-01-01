@@ -1,7 +1,5 @@
 <!-- Personal academic portfolio — Vibhansh Bamnia. New layout. -->
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/255945302?v=4&amp;s=240" width="136" alt="Vibhansh Bamnia — profile photograph" />
-  <br /><br />
   <img src="./assets/personal-hero.svg" width="100%" alt="Vibhansh Bamnia — Life Sciences undergraduate at HNBGU, exploring Earth science and applied AI" />
 </div>
 
