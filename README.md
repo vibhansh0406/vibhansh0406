@@ -1,9 +1,8 @@
 <!-- Personal academic portfolio — Vibhansh Bamnia. New layout. -->
 <div align="center">
-  <img src="./assets/personal-hero.svg" width="100%" alt="Vibhansh Bamnia — Life Sciences undergraduate at HNBGU, exploring Earth science and applied AI" />
+  <img src="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/8275a9f06709c02a8534a6dac86e37d1ce67/assets/personal-hero.svg" width="100%" alt="Vibhansh Bamnia — Life Sciences undergraduate at HNBGU, exploring Earth science and applied AI" />
 </div>
 
-# Vibhansh Bamnia
 
 **B.Sc. Life Sciences student · Hemvati Nandan Bahuguna Garhwal University (HNBGU), Srinagar, Uttarakhand, India.**
 
@@ -40,7 +39,7 @@ My current interests give me a direction for future coursework, fieldwork and in
 ## 02 · Independent projects
 
 <a href="https://vedalab.pages.dev/">
-  <img src="./assets/personal-lab-divider.svg" width="100%" alt="VEDA Lab — independent research exploration and technology projects" />
+  <img src="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/8275a9f06709c02a8534a6dac86e37d1ce67/assets/personal-lab-divider.svg" width="100%" alt="VEDA Lab — independent research exploration and technology projects" />
 </a>
 
 **Co-founder, VEDA Lab · Since 2025**
@@ -50,8 +49,8 @@ VEDA Lab is my independent platform for exploring AI-assisted research, software
 ### Selected work
 
 <p align="center">
-  <a href="https://github.com/vibhansh0406/HNBGU_app"><img src="./assets/personal-campusone-card.svg" width="49%" alt="CampusOne — student Android product" /></a>
-  <a href="https://huggingface.co/vibhansh/Veda-8B-v1-Cognitive"><img src="./assets/personal-veda8b-card.svg" width="49%" alt="Veda 8B — AI-assisted language model experimentation" /></a>
+  <a href="https://github.com/vibhansh0406/HNBGU_app"><img src="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/8275a9f06709c02a8534a6dac86e37d1ce67/assets/personal-campusone-card.svg" width="49%" alt="CampusOne — student Android product" /></a>
+  <a href="https://huggingface.co/vibhansh/Veda-8B-v1-Cognitive"><img src="https://raw.githubusercontent.com/vibhansh0406/vibhansh0406/8275a9f06709c02a8534a6dac86e37d1ce67/assets/personal-veda8b-card.svg" width="49%" alt="Veda 8B — AI-assisted language model experimentation" /></a>
 </p>
 
 | Project | Focus and contribution | Explore |
